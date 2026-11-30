@@ -1,0 +1,40 @@
+{
+  "version": 2,
+  "skills": {
+    "avoid-ai-design": {
+      "source": "funboy322/avoid-ai-design",
+      "commit": "60f5853a706873da3a30b3ddf3cc29f9683c885c",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "34164e9499ee178a070f5a52b087b89789962f6878dccf1ccd58e40faa19e4ec"
+    },
+    "frontend-design": {
+      "source": "wjgoarxiv/my-frontend-design-skill",
+      "commit": "4491f19633b600c1cfdb374161621995e381daad",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "dfe9a7ff486de51f3d306cf19f0eb9d13d4e1e58f3475f7975ee4c13452c77d9"
+    },
+    "hallmark": {
+      "source": "nutlope/hallmark",
+      "commit": "04977e15f3dfd6ee4b74c887dac3eb52665d6c92",
+      "sourceType": "github",
+      "skillPath": "skills/hallmark/SKILL.md",
+      "computedHash": "e5d4ee5cf0af2dcc81a23ef49b587fbfd71236ff9f9df9da12d3bf347e26e572"
+    },
+    "impeccable": {
+      "source": "pbakaus/impeccable",
+      "commit": "89dd7ea1627fa5a68fc528212293fa9e46ee8972",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "computedHash": "f67882e6c8a0707b0451dcf5e39ad8c592e04099987d5fc0fdbfca7e31752ae4"
+    },
+    "oil-ui": {
+      "source": "oil-oil/oil-ui",
+      "commit": "f0febcebb4cefc11069c53bc895c11cb75960f5d",
+      "sourceType": "github",
+      "skillPath": "SKILL.md",
+      "computedHash": "3727a83500e638317d1a4f63971424db2ea2be8af96fa5f762308e66d3ef6d12"
+    }
+  }
+}
