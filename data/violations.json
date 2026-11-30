@@ -1,5 +1,135 @@
 [
  {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed an accumulation of soil residues inside the ice machine. PIC was informed and states that the ice machine had been cleaned since the last inspection--Inspector observes that the ice machine is less soiled during today’s inspection, but still needs additional cleaning. PIC will clean the remaining soils and will maintain the machine regularly to prevent contamination. Ensure food-contact surfaces are clean to sight and touch.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch. [Pf]",
+  "inspection_id": "830119"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "A stack of plates and ice scoop were observed sitting in the handwashing sink at the bar. A discussion about having the hand sink accessible was held. The PIC removed the items mentioned. Ensure that the hand sink is available and accessible at all times.",
+  "citation": "5-205.11",
+  "citation_text": "5-205.11 Using a Handwashing Sink. (A) A HANDWASHING SINK shall be maintained so that it is accessible at all times for EMPLOYEE use. (B) A HANDWASHING SINK may not be used for purposes other than handwashing. (C) An automatic handwashing facility shall be used in accordance with manufacturer’s instructions.",
+  "inspection_id": "830010"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was no paper towel at the bar hand sink during today’s inspection. PIC informed inspector that the paper towels were getting purchased and will be at the facility shortly. The Paper towels were later delivered. Ensure that all the hand sinks within the facility are supplied with the necessary supplies at all times to ensure proper handwashing.",
+  "citation": "6-301.12",
+  "citation_text": "6-301.12 Hand Drying Provision. Each HANDWASHING SINK or group of adjacent HANDWASHING SINKS shall be provided with: (A) Individual, disposable towels; (B) A continuous towel system that supplies the user with a clean towel; or (C) A heated-air hand drying device; or (D) A hand drying device that employs an air-knife system that delivers high velocity, pressurized air at ambient temperatures.",
+  "inspection_id": "830010"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed dirty mop water in the mop bucket with the mop head in it. The PIC stated that the dirty water was from the morning cleaning. Education was provided. Ensure that the dirty mop water is discarded immediately after use at all times.",
+  "citation": "6-501.15",
+  "citation_text": "6-501.15 Cleaning Maintenance Tools, Preventing Contamination. FOOD preparation sinks, HANDWASHING SINKS, and WAREWASHING EQUIPMENT may not be used for the cleaning of maintenance tools, the preparation or holding of maintenance materials, or the disposal of mop water and similar liquid wastes.",
+  "inspection_id": "830010"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following were observed.\n1. The hand sink and triple sink at the bar were observed not caulked. The caulking on the hand sink in the men lavatory was observed coming off the wall.\n2. The coving tiles in the mop room/office were observed missing.\nDiscussed with the PIC. The PIC assured inspector that the relevant repairs will be done. \nEnsure that the sinks are caulked and the wall sealed to the floor appropriately.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "830010"
+ },
+ {
+  "item": 13,
+  "title": "Food in good condition, safe, and unadulterated.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed multiple cans to be severely dented. PIC was made aware and education was conducted regarding package integrity. PIC voluntarily discarded the dented cans.",
+  "citation": "3-202.15",
+  "citation_text": "3-202.15 Package Integrity. FOOD packages shall be in good condition and protect the integrity of the contents so that the FOOD is not exposed to ADULTERATION or potential contaminants.[Pf]",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Multiple sanitizer buckets throughout the facility did not register on the inspectors test strips. The sanitizer concentration was checked at the dispenser and tested at 200ppm. Staff remade sanitizer buckets to be placed throughout the facility. Ensure that chemical sanitizer solution concentrations are monitored frequently to ensure they are within the manufactures guidelines.",
+  "citation": "4-501.114(A)",
+  "citation_text": "4-501.114(A) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (A) A chlorine solution shall have a minimum temperature based on the concentration and PH of the solution as listed in the chart in 4-501.114 (A). [P]",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 28,
+  "title": "Toxic substances properly identified, stored and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed a spray bottle of sanitizer solution at the bar to not be labeled. A label was added to the spray bottle to correct the violation. Ensure that all items not in original packaging are clearly labeled.",
+  "citation": "7-101.11",
+  "citation_text": "7-101.11 Identifying Information, Prominence. Containers of POISONOUS OR TOXIC MATERIALS and PERSONAL CARE ITEMS shall bear a legible manufacturer's label.  [P]",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 39,
+  "title": "Contamination prevented during food preparation, storage and display.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT: Observed multiple TCS items to be stored on floor in walk in cooler. Discussed with PIC, items were moved to shelving unit. Ensure any TCS item is stored at least 6 inches off of ground.",
+  "citation": "3-305.11(A)",
+  "citation_text": "3-305.11(A) Food Storage. (A) Except as specified in (B) and (C) of this section, FOOD shall be protected from contamination by storing the FOOD: (1) In a clean, dry location; (2) Where it is not exposed to splash, dust, or other contamination; and (3) At least 15 cm (6 inches) above the floor.[C]",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 41,
+  "title": "Wiping cloths: properly used and stored.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed wet rags stored on the counter and cutting boards in the kitchen. Wiping cloths are to be stored in sanitizer solution in between uses. Ensure that in use wiping rags are stored in sanitizer buckets.",
+  "citation": "3-304.14(B)",
+  "citation_text": "3-304.14(B) Wiping Cloths, Use Limitation. (B) Cloths in-use for wiping counters and other EQUIPMENT surfaces shall be: (1) Held between uses in a chemical sanitizer solution at a concentration specified under § 4-501.114; and (2) Laundered daily as specified under 4-802.11(D). [C]",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the following the be in need of repair:\n1. The trim near the rear door needs replaced.\n2. A ceiling tile is delaminated and starting to fall down near the rear door.\n3. The trim on the corner of the service counter needs replaced.\n\nEnsure that all physical facilities are maintained in good repair.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair. [C]",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the following in need of cleaning:\n1. Soda syrup has spilt on the floor near the soda syrup racks.\n2. Dead bugs on the floor near the soda syrup racks.\n3. The floor of the walk in cooler has soil accumulation under shelving.\n4. Dust has accumulated on the ceiling tiles throughout the kitchen.\n\nEnsure that all physical facilities are cleaned frequently.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "829997"
+ },
+ {
+  "item": 58,
+  "title": "Allergen awareness training for CFPM",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed there to be no CFPM with allergen awareness training present during the inspection. The PIC is a certified food protection manager but the CFPM that has the allergen awareness training is not working today. Due to the high risk categorization of the facility a CFPM with allergen training must be present during food preparation and service. Ensure there is a CFPM with allergen training present during future inspections. \n\n410 ILCS 625/3.07(b). Allergen awareness training. (b) Unless otherwise provided, all certified food service sanitation managers employed by a restaurant must receive or obtain training in basic allergen awareness principles within 30 days after employment and every 3 years thereafter. Training programs must be accredited by the American National Standards Institute or another reputable accreditation agency under the ASTM International E2659-09 (Standard Practice for Certificate Programs). There is no limit to how many times an employee may take the training. [C]",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "829997"
+ },
+ {
   "item": 3,
   "title": "Management, food employee and conditional employee; knowledge, responsibilities and reporting.",
   "repeat": false,
