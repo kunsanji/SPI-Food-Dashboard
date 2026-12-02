@@ -1,5 +1,375 @@
 [
  {
+  "item": 57,
+  "title": "Food handler training",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed staff present and handling food without a valid food handler’s certification. The person in charge (PIC) had a certified food protection manager certificate, but the rest of the staff were not certified. The inspector informed the PIC that all staff must have a valid food handler’s certificate to prepare or serve food (including ice). Shift Smart employees must also have valid food handler’s certificates to work with food in the facility. The inspector will look for valid certification during the next routine inspection. \n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "830460"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Dish employee was observed moving from handling dirty dishes to clean dishes without washing hands between tasks. CORRECTED- Discussed with PIC. Review “when to wash” with employees. Hands should be washed between tasks in which hands may have been contaminated like after handling dirty dishes.",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (A) After touching bare human body parts other than clean hands and clean, exposed portions of arms; (B) After using the toilet room; (C) After caring for or handling SERVICE ANIMALS or aquatic animals as specified in 2-403.11(B); (D) Except as specified in 2-401.11(B), after coughing, sneezing, using a handkerchief or disposable tissue, using TOBACCO PRODUCTS, eating, or drinking; (E) After handling soiled EQUIPMENT or UTENSILS; (F) During FOOD preparation, as often as necessary to remove soil and contamination and to prevent cross contamination when changing tasks; (G) When switching between working with raw FOOD and working with READY-TO-EAT FOOD; (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.",
+  "inspection_id": "830346"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "SECOND REPEAT- There was a container of raw eggs above a container of strawberry topping in the bottom of the preparation cooler. CORRECTED- The raw eggs were moved to the bottom shelf. Ensure that food is protected from contamination during preparation, storage, holding, and display. Ensure that staff are educated on proper storage order.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "830346"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following food-contact surfaces were observed to be in need of cleaning:\n\n1. The soda nozzles were observed to have an accumulation of soil residue in them.\n2. The ice baffle on the ice machine was observed to have a slight accumulation of soil residue on it.\n3. The can opener blade was observed to have an accumulation of soil residue on it. \n\nCORRECTED- This was discussed with the PIC and these food-contact surfaces were cleaned during the inspection. Ensure that food-contact surfaces are regularly cleaned and maintained cleaned.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "830346"
+ },
+ {
+  "item": 43,
+  "title": "In-use utensils: properly stored.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There were knives that were being stored on the cook-line in-between the preparation table and the steam table. The sides of the preparation table and the steam table are not surfaces that are frequently cleaned and sanitized. CORRECTED- This was discussed with the employee on the cook-line and the knives were removed to be cleaned and sanitized. Ensure that in-use utensils are stored on clean, sanitized food-contact surfaces.",
+  "citation": "3-304.12(C)",
+  "citation_text": "3-304.12(C) In-Use Utensils, Between-Use Storage. During pauses in FOOD preparation or dispensing, FOOD preparation and dispensing UTENSILS shall be stored:(C) On a clean portion of the food preparation table or cooking equipment only if the in-use utensil and the food-contact surface of the food preparation table or cooking equipment are cleaned and sanitized at a frequency specified under §§ 4-602.11 and 4-702.11.",
+  "inspection_id": "830346"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FIRST REPEAT- The floor under the fryers is observed to have an accumulation of soil residue and grease on it. This was discussed with the PIC. Ensure that this floor is being regularly cleaned to prevent the accumulation of soil residues and grease.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "830346"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is a buildup of ice on the floor of the walk in freezer used by the deli and bakery departments. The facility is aware of the buildup. Ensure that ice is removed as soon as possible to prevent accumulation and slipping hazards for employees.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris.",
+  "inspection_id": "830344"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Overall, the back storage area is in need of major cleaning. Observed accumulated debris on the floors, shelves, and walls throughout the entire walkway behind produce and the deli area. Ensure that areas are cleaned as frequent as necessary to prevent debris accumulation, as well as unwanted insects and rodents.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "830344"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "A major piece of plastic is missing from the container that stores clean decorating tools. The container is being reused to store tools and could continue to chip, possibly leaving broken pieces of plastic to fall inside of the decorating tools. The PIC assured that the bucket would be replaced. Ensure that  materials used to store clean utensils are always in good condition. \n\n4-101.11(B)-(E) Characteristics. Materials that are used in the construction of UTENSILS and FOOD-CONTACT SURFACES of EQUIPMENT may not allow the migration of deleterious substances or impart colors, odors, or tastes to FOOD and under normal use conditions shall be: (B) Durable, CORROSION-RESISTANT, and nonabsorbent; (C) Sufficient in weight and thickness to withstand repeated WAREWASHING; (D) Finished to have a SMOOTH, EASILY CLEANABLE surface; and (E) Resistant to pitting, chipping, crazing, scratching, scoring, distortion, and decomposition.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "830340"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The triple sink, along with the handwashing sink is in need of caulking. There is about an half inch gap between the wall and the sinks. Ensure that sinks are caulked to prevent debris buildup.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "830340"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The entire bakery area could benefit from a deep cleaning. There was a significant amount of icing, sprinkles, and other food debris observed on the floors through the bake shop. Discussed with the PIC. Ensure that physical facilities are cleaned as frequent as necessary to keep them clean.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "830340"
+ },
+ {
+  "item": 4,
+  "title": "Proper use of restriction and exclusion.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "2-201.11(D)",
+  "citation_text": "2-201.11(D) Responsibility of Permit Holder, Person in Charge, and Conditional Employees. Responsibility of the Person In Charge to Exclude or Restrict. (D) The PERSON IN CHARGE shall ensure that a FOOD EMPLOYEE who exhibits or reports a symptom, or who reports a diagnosed illness or a history of exposure as specified under Subparagraphs (A)(1) - (5) of this section is: (1) EXCLUDED as specified under 2-201.12 (A) - (C), and Subparagraphs (D)(1), (E)(1), (F)(1), or (H)(1) and in compliance with the provisions specified under 2-201.13(A) - (H); or (2) RESTRICTED as specified under Subparagraphs 2-201.12 (D)(2), (E)(2), (F)(2), (G), (H)(2), or 2-201.12(I) or (J) and in compliance with the provisions specified under 2-201.13(D) - (J).  \n\nProcedures were not in place for the restriction/exclusion of ill employees in the facility. The hand outs given by SCDPH were given and the PIC was instructed to maintain copies at the facility moving forward. Ensure that required paperwork is maintained at the facility moving forward.",
+  "inspection_id": "830279"
+ },
+ {
+  "item": 5,
+  "title": "Procedures for responding to vomiting and diarrheal events.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "2-501.11",
+  "citation_text": "2-501.11 Clean-up of Vomiting and Diarrheal Events. A FOOD ESTABLISHMENT shall have written procedures for EMPLOYEES to follow when responding to vomiting or diarrheal events that involve the discharge of vomitus or fecal matter onto surfaces in the FOOD ESTABLISHMENT. The procedures shall address the specific actions EMPLOYEES must take to minimize the spread of contamination and the exposure of EMPLOYEES, consumers, FOOD, and surfaces to vomitus or fecal matter.\n\nOn arrival the facility did not have procedures in place for the clean up of vomit/ diarrheal events in the facility. The situation was discussed and the procedure given out by SCDPH was planned to be sent via email the following day. Ensure needed procedures are maintained in the facility at all times.",
+  "inspection_id": "830279"
+ },
+ {
+  "item": 9,
+  "title": "No bare-hand contact with RTE food or a pre-approved alternative procedure properly allowed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed an employee using a cup and their bare hands to transfer ice from underneath the soda dispenser to a metal pan. PIC was made aware and the ice from underneath the soda dispenser was discarded and replaced with fresh ice. Ensure that bare hand contact of ready to eat food is prevented by using a utensil or gloved hands.",
+  "citation": "3-301.11(B)",
+  "citation_text": "3-301.11(B) Preventing Contamination from Hands. (B) Except when washing fruits and vegetables as specified under §3-302.15 or as specified in (D) and (E) of this section, FOOD EMPLOYEES may not contact exposed, READY-TO-EAT FOOD with their bare hands and shall use suitable UTENSILS such as deli tissue, spatulas, tongs, single-use gloves, or dispensing EQUIPMENT. [P]",
+  "inspection_id": "830276"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed a pan of diced tomatoes stored in the walk in cooler to be dated 11-20-2026. The inspection was conducted on 11-30-2026. PIC was made aware and explained that the label had not been updated when the tomatoes were prepared. The pan of diced tomatoes was voluntarily discarded. Ensure that all food items are labeled and dated on day of production and discarded after 7 days.",
+  "citation": "3-501.17(A)",
+  "citation_text": "3-501.17(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (A) Except when PACKAGING FOOD using a REDUCED OXYGEN PACKAGING method as specified under § 3-502.12, and except as specified in (E) and (F) of this section, refrigerated, READY-TO-EAT, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and held in a FOOD ESTABLISHMENT for more than 24 hours shall be clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5C (41F) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1. [Pf]",
+  "inspection_id": "830276"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed a slow moving adult roach on the wall beside the standing freezer. Dead roaches were observed underneath the dish machine chemical sanitizer buckets. Pest control was discussed with PIC. PIC stated that Bacon does the pest control for the facility every 2 weeks.",
+  "citation": "6-501.111",
+  "citation_text": "6-501.111 (A)(B) and (D) Controlling Pests. The PREMISES shall be maintained free of insects, rodents, and other pests. The presence of insects, rodents, and other pests shall be controlled to eliminate their presence on the PREMISES by: (A) Routinely inspecting incoming shipments of FOOD and supplies; (B) Routinely inspecting the PREMISES for evidence of pests; and (D) Eliminating harborage conditions. [C]",
+  "inspection_id": "830276"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the handwashing sink in the kitchen to be continuously dripping. Discussed with PIC. The PIC is aware of the drip and has made arrangements to have it repaired. A follow up has been scheduled for Thursday, December 3rd.  Ensure that plumbing is maintained in good repair.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW. [P]",
+  "inspection_id": "830276"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "Inspectors observed the following to be in need of repair:\n1. (REPEAT) The caulking on the three compartment sink was observed to be coming off. \n2. A broken floor tile along the cook line. \n\nEnsure that surfaces are smooth and easily cleanable.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted.",
+  "inspection_id": "830276"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a leak in the plumbing of the handwashing sink at the bar. In addition, the faucet on the sink in the far left corner of the bar was missing. PIC labeled the sink with an “OUT OF ORDER” signage. The PIC assured inspector that the relevant repairs will be done. Ensure that the plumbing at the above mention sinks are in good repair.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW.",
+  "inspection_id": "830274"
+ },
+ {
+  "item": 28,
+  "title": "Toxic substances properly identified, stored and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed 2 spray bottles containing chemicals to be stored on the same shelves as food products. Discussed with PIC, education was provided and spray bottles were moved to appropriate locations. Ensure any chemicals are stored in way that prevents any possible contamination.",
+  "citation": "7-201.11",
+  "citation_text": "7-201.11 Separation. Poisonous or toxic materials shall be stored so they can not contaminate food, equipment, utensils, linens, and single-service and single-use articles by: (A) Separating the POISONOUS OR TOXIC MATERIALS by spacing or partitioning; and (B) Locating the POISONOUS OR TOXIC MATERIALS in an area that is not above FOOD, EQUIPMENT, UTENSILS, LINENS, and SINGLE-SERVICE or SINGLE-USE ARTICLES.",
+  "inspection_id": "830265"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed a leak to be present within back freezer. Discussed with PIC, ice is accumulating at the bottom of the freezer. Items stored within freezer are stored out of contact with leak. Freezer will be serviced. Ensure equipment is working to a standard that meets the manufactures standard. A follow up will be issued for 12/9/26.",
+  "citation": "4-501.11(A)",
+  "citation_text": "4-501.11(A) Good Repair and Proper Adjustment. (A) EQUIPMENT shall be maintained in a state of repair and condition that meets the requirements specified under Parts 4-1 and 4-2.",
+  "inspection_id": "830265"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed food debris accumulation in the following areas:\n1) Under front prep cooler lids.\n2) On the front prep cooler bottom doors. \n\nDiscussed with PIC, areas will be cleaned. Ensure non food contact surfaces are being cleaned at a frequency that prevents food debris accumulation.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris.",
+  "inspection_id": "830265"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed caulking to be needing replaced in the following areas:\n1) The front hand sink.\n2) The back triple sink.\n3) The mop sink.\n4) The men’s math room hand sink. \n\nDiscussed with PIC, areas will be recaulked. Ensure caulking is replaced as needed.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "830265"
+ },
+ {
+  "item": 3,
+  "title": "Management, food employee and conditional employee; knowledge, responsibilities and reporting.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that the employee health reporting agreements have not been completed by employees. CORRECTED: PIC was notified, and had employees read and sign the employee health reporting agreements during the inspection. Ensure that the employee health as it relates to food safety is reported to the PIC.",
+  "citation": "2-103.11(P)",
+  "citation_text": "2-103.11(P) Person In Charge. The PERSON IN CHARGE shall ensure that: (P) FOOD EMPLOYEES and CONDITIONAL EMPLOYEES are informed in a verifiable manner of their responsibility to report in accordance with LAW, to the PERSON IN CHARGE, information about their health and activities as they relate to diseases that are transmissible through FOOD, as specified under 2-201.11(A). [Pf]",
+  "inspection_id": "830264"
+ },
+ {
+  "item": 9,
+  "title": "No bare-hand contact with RTE food or a pre-approved alternative procedure properly allowed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that there are unwrapped straws available at the bar, which means that the food-contact surfaces that can touch the mouth are open to contamination from bare hands. CORRECTED: PIC was notified and stated that the establishment where they have been buying their restaurant supplies has stopped supplying wrapped straws. The current straws were sourced elsewhere. PICs pulled the unwrapped straws from service and PIC ordered wrapped straws during the inspection. Inspector and PIC and discussed using barrier (i.e. gloves, napkins) to handle unwrapped straws. Ensure that food-contact surfaces are not handled with barehands, and instead barriers are used to handle food-contact surfaces.",
+  "citation": "3-301.11(B)",
+  "citation_text": "3-301.11(B) Preventing Contamination from Hands. (B) Except when washing fruits and vegetables as specified under §3-302.15 or as specified in (D) and (E) of this section, FOOD EMPLOYEES may not contact exposed, READY-TO-EAT FOOD with their bare hands and shall use suitable UTENSILS such as deli tissue, spatulas, tongs, single-use gloves, or dispensing EQUIPMENT. [P]",
+  "inspection_id": "830264"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "Observed that the interior of the ice machine door has unsealed foam that is showing wear and tear. PIC was notified, and will get the door replaced with one where the surface is smooth and easily cleanable. Ensure that materials used for food-contact surfaces of equipment is smooth and easily cleanable.\n\n4-101.11(B)-(E) Characteristics. Materials that are used in the construction of UTENSILS and FOOD-CONTACT SURFACES of EQUIPMENT may not allow the migration of deleterious substances or impart colors, odors, or tastes to FOOD and under normal use conditions shall be: (B) Durable, CORROSION-RESISTANT, and nonabsorbent; (C) Sufficient in weight and thickness to withstand repeated WAREWASHING; (D) Finished to have a SMOOTH, EASILY CLEANABLE surface; and (E) Resistant to pitting, chipping, crazing, scratching, scoring, distortion, and decomposition. [C]",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "830264"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that the soda gun dispenser holder was not draining. PIC was notified and determined that the drain hose had a kink in it, and fixed it so that the liquid would drain properly. However, after the majority of the liquid had drained away, it was determined that the construction of the holder was not sloped correctly to the outlet (outlet was in the side instead of the bottom), so the draining action would always be incomplete. PIC will notify the installer/ manufacturer of the issue and getting the equipment either adjusted or replaced to ensure that it will allow for complete draining.",
+  "citation": "4-204.120",
+  "citation_text": "4-204.120 Equipment Compartments, Drainage. EQUIPMENT compartments that are subject to accumulation of moisture due to conditions such as condensation, FOOD or BEVERAGE drip, or water from melting ice shall be sloped to an outlet that allows complete draining. [C]",
+  "inspection_id": "830264"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "(i) Observed that the ceiling near the fan vents in the walk-in cooler was covered in soil residues. PIC was notified and stated that the new compressor and condenser installation blew the soils through the fan system, and it has not been cleaned yet. \n(ii) Observed that the hood baffles has an accumulation of grease, dust, and soil residues. PIC was notified and will clean the baffles by the next routine inspection.\nEnsure that nonfood-contact surfaces are cleaned at a frequency to prevent an accumulation of soil residues.",
+  "citation": "4-602.13",
+  "citation_text": "4-602.13 Nonfood-Contact Surfaces. NonFOOD-CONTACT SURFACES of EQUIPMENT shall be cleaned at a frequency necessary to preclude accumulation of soil residues. [C]",
+  "inspection_id": "830264"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed a wet mop stored in the lower basin of the mop bucket where it cannot properly air-dry. CORRECTED: PIC was notified and the mop was moved the upper basket of the mop bucket where it can sufficient drain and air-dry. Ensure mops are stored so that they can air-dry between uses without soiling walls, equipment, or supplies.",
+  "citation": "6-501.16",
+  "citation_text": "6-501.16 Drying Mops. After use, mops shall be placed in a position that allows them to air-dry without soiling walls, EQUIPMENT, or supplies. [C]",
+  "inspection_id": "830264"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "Repeat Violation\n\nInspectors observed raw vegetables to be stored directly under raw meats in the prep cooler. The top of the prep cooler does not have adequate separation from the bottom shelves. Therefore, raw meats cannot be stored in the prep cooler top with vegetables underneath. The items in the prep cooler were reordered during the inspection. \n\nInspectors observed raw chicken to be stored on the top shelf in the walk-in cooler above cooked chicken. The PIC was reminded of storage order guidelines and the items were rearranged. Ensure proper storage order guidelines are followed in the future.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "830261"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the back door of the facility to have a considerable draft. There is sunlight visible between the door trim and the door itself. Ensure the door is repaired to prevent pest encroachment.",
+  "citation": "6-202.15(A)",
+  "citation_text": "6-202.15(A) Outer Openings, Protected. (A) Except as specified in (B), (C), and (E) and under (D) of this section, outer openings of a FOOD ESTABLISHMENT shall be protected against the entry of insects and rodents by: (1) Filling or closing holes and other gaps along floors, walls, and ceilings; (2) Closed, tight-fitting windows; and (3) Solid, self-closing, tight-fitting doors.",
+  "inspection_id": "830261"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the flooring underneath the fryers and upright coolers of the facility to be heavily soiled with food waste. Inspectors advised the PIC to pull equipment from the wall for deep cleaning. Keeping the facility free of food deposits will help prevent pest concerns moving forward.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "830261"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a wastewater leak from the drainage line of the utility sink. Inspector will follow-up on November 30, 2026 to ensure the utility sink has been repaired.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW.",
+  "inspection_id": "830259"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following nonfood contact surfaces are observed to be in need of cleaning: \n\n1.  The shelves under the table holding the hot holding of the nacho chips and cheese.\n2. There is grease build-up inside of the cabinets under the fryer.\n\nThis was discussed with the PIC. Ensure that nonfood contact surfaces are cleaned and maintained cleaned.",
+  "citation": "4-602.13",
+  "citation_text": "4-602.13 Nonfood-Contact Surfaces. NonFOOD-CONTACT SURFACES of EQUIPMENT shall be cleaned at a frequency necessary to preclude accumulation of soil residues.",
+  "inspection_id": "830195"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The triple sink’s sealing is observed to be in a state of disrepair and has an accumulation of soil residue on it. This was discussed with the PIC. Ensure that the triple sink is re-sealed and that it is made to be smooth and easily cleanable. Physical facilities should be maintained in good repair.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "830195"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "The following physical facilities are observed to be in need of cleaning:\n\n1. The floors under the triple sink and equipment in the kitchen.\n2. SECOND REPEAT- The floors under equipment across from the popcorn machine. \n\nThis was discussed with the PIC. Ensure that physical facilities are cleaned and maintained cleaned.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "830195"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The coving in the upstairs dry storage room on the back wall is observed to be separated from the wall. This was discussed with the PIC. Ensure that the coving is re-sealed to the wall.",
+  "citation": "6-201.13(A)",
+  "citation_text": "6-201.13(A) Floor and Wall Junctures, Coved, and Enclosed or Sealed. (A) In FOOD ESTABLISHMENTS in which cleaning methods other than water flushing are used for cleaning floors, the floor and wall junctures shall be coved and closed to no larger than 1 mm (one thirty-second inch).",
+  "inspection_id": "830195"
+ },
+ {
   "item": 16,
   "title": "Food-contact surfaces; cleaned and sanitized.",
   "repeat": false,
