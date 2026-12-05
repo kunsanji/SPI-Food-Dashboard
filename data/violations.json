@@ -1,5 +1,105 @@
 [
  {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed multiple employees without gloves and donning gloves without handwashing. Education was provided and the behavior was abolished. Ensure that employees are knowledgeable to practice the appropriate handwashing procedures and gloves usage at all times.",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (A) After touching bare human body parts other than clean hands and clean, exposed portions of arms; (B) After using the toilet room; (C) After caring for or handling SERVICE ANIMALS or aquatic animals as specified in 2-403.11(B); (D) Except as specified in 2-401.11(B), after coughing, sneezing, using a handkerchief or disposable tissue, using TOBACCO PRODUCTS, eating, or drinking; (E) After handling soiled EQUIPMENT or UTENSILS; (F) During FOOD preparation, as often as necessary to remove soil and contamination and to prevent cross contamination when changing tasks; (G) When switching between working with raw FOOD and working with READY-TO-EAT FOOD; (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT x2 The internal surface of the coffee maker was observed to have a buildup of soil.\nDiscussed with the PIC. The coffee maker was cleaned and sanitized. Ensure that food contact surfaces are monitored, cleaned, and sanitized at a regular frequency.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following were observed.\n1. The chlorine concentration in the dish machine tested at zero. Multiple testing attempts were conducted and the concentration appeared lower than the appropriate level. \n2. The Quaternary Ammonia Sanitizer in the buckets were test between 0-100 ppm. Multiple attempts were employed but there was no positive results.\n\nThe PIC was made aware. The sanitizer in the dish machine was changed and the sani bucket remade. The appropriate concentration ranges were ancquired.  Ensure that the dish machine is fixed and the sanitizer monitored at a regular frequency.",
+  "citation": "4-501.144(E)",
+  "citation_text": "4-501.144(E) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (E) If a chemical SANITIZER other than chlorine, iodine, or a quaternary ammonium compound is used, it shall be applied in accordance with the EPA-registered label use instructions.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 39,
+  "title": "Contamination prevented during food preparation, storage and display.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Three containers of fish were observed uncovered in the walk-in cooler. The PIC was made aware. The food items were covered immediately. Ensure that food items are proceed from environmental sources of contamination at all times.",
+  "citation": "3-305.14",
+  "citation_text": "3-305.14 Food Preparation. During preparation, unPACKAGED FOOD shall be protected from environmental sources of contamination.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 44,
+  "title": "Utensils, equipment, and linens: properly stored, dried, and handled.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed clean linens being stored in the employees’ bathroom. Discussed with the PIC. The PIC assured inspectors that the linens will be relocated as soon as the traffic within the facility slows. Ensure that linens are stored in the appropriate places at all times.",
+  "citation": "4-903.12(A)(1)",
+  "citation_text": "4-903.12(A)(1) and A(3)-(8) Prohibitions. (A) Except as specified in (B) of this section, cleaned and SANITIZED EQUIPMENT, UTENSILS, laundered LINENS, and SINGLE-SERVICE and SINGLE-USE ARTICLES may not be stored: (1) In locker rooms; (3) In garbage rooms; (4) In mechanical rooms; (5) Under sewer lines that are not shielded to intercept potential drips; (6) Under leaking water lines including leaking automatic fire sprinkler heads or under lines on which water has condensed; (7) Under open stairwells; or (8) Under other sources of contamination.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The hot water plumbing line on the handwashing sink behind the hamburger grill was observed not working. The PIC was made aware. The PIC assured inspectors that the necessary repairs will be done. Ensure that the plumbing line is repair to be in compliance with the law.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The trash bin in the employee bathroom was observed without a lid. The bathroom is a unisex facility. Discussed with the PIC. The PIC assured inspectors that  a lid will be provided for the trash bin. Ensure that the lid is provided for the trash bin.",
+  "citation": "5-501.17",
+  "citation_text": "5-501.17 Toilet Room Receptacle, Covered. A toilet room used by females shall be provided with a covered receptacle for sanitary napkins.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT The tile trim in the utility closet was observed with soil accumulation and the caulking coming off the wall.  PIC was made aware. Ensure that the accumulation is cleaned and trim sealed properly providing a smooth and easily cleanable surface.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed dirty mop water and the mop head sitting in the mop bucket. Discussed with the PIC. The mop water was discarded and mop head stored properly. Ensure that the dirty mop water is discarded immediately after use and mop head stored properly at all times.",
+  "citation": "6-501.15",
+  "citation_text": "6-501.15 Cleaning Maintenance Tools, Preventing Contamination. FOOD preparation sinks, HANDWASHING SINKS, and WAREWASHING EQUIPMENT may not be used for the cleaning of maintenance tools, the preparation or holding of maintenance materials, or the disposal of mop water and similar liquid wastes.",
+  "inspection_id": "831138"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Six individual portions of lemon cake were observed outdated in the 3 door cooler. CORRECTED- PIC removed the cake from the cooler. Ensure all ready-to-eat TCS foods are labeled with the date they were opened, and used or discarded within 7 days after.",
+  "citation": "3-501.17(B)",
+  "citation_text": "3-501.17(B) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (B) Except as specified in (E) - (G) of this section, refrigerated, READY-TO-EAT TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and PACKAGED by a FOOD PROCESSING PLANT shall be clearly marked, at the time the original container is opened in a FOOD ESTABLISHMENT and if the FOOD is held for more than 24 hours, to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded, based on the temperature and time combinations specified in (A) of this section and: (1) The day the original container is opened in the FOOD ESTABLISHMENT shall be counted as Day 1; and (2) The day or date marked by the FOOD ESTABLISHMENT may not exceed a manufacturer’s use-by date if the manufacturer determined the use-by date based on FOOD safety. [Pf]",
+  "inspection_id": "831133"
+ },
+ {
   "item": 23,
   "title": "Proper date marking and disposition.",
   "repeat": false,
