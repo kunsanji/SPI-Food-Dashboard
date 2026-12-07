@@ -1,5 +1,135 @@
 [
  {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed no certified food protection manager present during today’s inspection. A manager arrived during the inspection, but her certificate was expired. The PIC stated that the facility is going through staffing changes, and the new manager is not yet certified. Ensure a certified food protection manager is present at all times of food preparation and service. The inspector will follow-up on certification at the next routine inspection.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "831574"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "Repeat Violation\n\nObserved hot dogs and brats in the back cooler to be opened with no date mark. There is a system in place which automatically prints a date marking label when the package is opened. The PIC was informed and will educate staff on proper date marking. A valid date mark was placed on the items during today’s visit. Ensure staff are placing date marking labels on packages after opening to prevent the sale of out-of-date products.",
+  "citation": "3-501.17(A)",
+  "citation_text": "3-501.17(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (A) Except when PACKAGING FOOD using a REDUCED OXYGEN PACKAGING method as specified under § 3-502.12, and except as specified in (E) and (F) of this section, refrigerated, READY-TO-EAT, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and held in a FOOD ESTABLISHMENT for more than 24 hours shall be clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5C (41F) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1.",
+  "inspection_id": "831574"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed the flooring of the back room (particularly near the triple sink and grease trap) to be soiled with debris. Ensure the floors are cleaned prior to the next routine inspection.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "831574"
+ },
+ {
+  "item": 44,
+  "title": "Utensils, equipment, and linens: properly stored, dried, and handled.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed multiple cases of water and Propel to be stored on the floor. PIC was made aware and will move the cases to the shelfing unit when they restock on Sunday. Ensure that all food items are stored at least 6 inches off the floor.",
+  "citation": "4-903.11(A)",
+  "citation_text": "4-903.11(A) Equipment, Utensils, Linens, and Single-Service and Single-Use Articles. (A) Except as specified in (D) of this section, cleaned EQUIPMENT and UTENSILS, laundered LINENS, and SINGLE-SERVICE and SINGLE-USE ARTICLES shall be stored: (1) In a clean, dry location; (2) Where they are not exposed to splash, dust, or other contamination; and (3) At least 15 cm (6 inches) above the floor. [C]",
+  "inspection_id": "831469"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Upon arrival inspector observed both hand washing sinks at the bar to be obstructed. The handwashing sink near the corner of the bar is being used to store liquor bottles. The handwashing sink in the middle of the bar was being used to store a sanitizer buckets and pour spouts. PIC was made aware and the liquor bottles were moved to  a shelf to allow access to the handwashing sink. CORRECTED. Ensure that a handwashing sink is stocked and accessible at all times of service.",
+  "citation": "5-205.11",
+  "citation_text": "5-205.11 Using a Handwashing Sink. (A) A HANDWASHING SINK shall be maintained so that it is accessible at all times for EMPLOYEE use. (B) A HANDWASHING SINK may not be used for purposes other than handwashing. (C) An automatic handwashing facility shall be used in accordance with manufacturer’s instructions. [Pf]",
+  "inspection_id": "831467"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed there to be no chemical sanitizer solution made at the time of the inspection. The facility was in operation during the inspection. PIC was made aware, a bucket of sanitizer was prepared and tested at 200ppm quat on the inspector’s test strip. CORRECTED. Ensure there is a chemical sanitizer solution available for use during all service hours.",
+  "citation": "4-501.114(C)",
+  "citation_text": "4-501.114(C) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (C) A quaternary ammonium compound solution shall: (1) Have a minimum temperature of 24°C (75°F), (2) Have a concentration as specified under § 7-204.11 and as indicated by the manufacturer's use directions included in the labeling, and (3) Be used only in water with 500 MG/L hardness or less or in water having a hardness no greater than specified by the EPA-registered label use instructions. [P]",
+  "inspection_id": "831467"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed there to be no covered trash receptacle in the women’s restroom. Ensure there is a trash can with a lid in all restrooms used by women for feminine hygiene products prior to the next routine inspection.",
+  "citation": "5-501.17",
+  "citation_text": "5-501.17 Toilet Room Receptacle, Covered. A toilet room used by females shall be provided with a covered receptacle for sanitary napkins. [C]",
+  "inspection_id": "831467"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed the sanitizer bucket in the kitchen test at 0 ppm on the inspectors test strip. PIC was made aware and mentioned she had made the bucket around 3 hours ago. The sanitizer bucket was remade and tested at 200 ppm on the inspectors test strip. Ensure that chemical sanitizer concentrations are monitored and buckets are remade as needed to stay within the manufactures guidelines for chemical concentration.",
+  "citation": "4-501.114(C)",
+  "citation_text": "4-501.114(C) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (C) A quaternary ammonium compound solution shall: (1) Have a minimum temperature of 24°C (75°F), (2) Have a concentration as specified under § 7-204.11 and as indicated by the manufacturer's use directions included in the labeling, and (3) Be used only in water with 500 MG/L hardness or less or in water having a hardness no greater than specified by the EPA-registered label use instructions. [P]",
+  "inspection_id": "831463"
+ },
+ {
+  "item": 11,
+  "title": "Food obtained from approved source.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed multiple packages of frozen meat that contained no labeling. There is evidence that the facility is repackaging bulk meat into smaller portions to sell. There are foam deli trays and a plastic wrap hand wrapping machine in the back near the chest freezer. Due to the facility’s permitted risk category being a low, the facility should not be handling unpackaged food, all items being sold should be prepackaged. To upgrade to a medium or high risk permit level that would allow food-handling, a plan review would be required. Facility would, at minimum, need a triple sink for the ware washing procedure of wash, rinse and sanitize, as well as a dedicated handwashing sink used only for handwashing in the food prep area. Ensure that all food items being sold are prepackaged from an approved source.",
+  "citation": "3-201.11(A)",
+  "citation_text": "3-201.11(A) Compliance with Food Law. (A) FOOD shall be obtained from sources that comply with LAW. [P]",
+  "inspection_id": "831462"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a flat of raw shell eggs on a shelf above a jug of milk. CORRECTED. PIC was made aware and the shell eggs were moved to the bottom shelf. Ensure that all ready to eat food items are stored in a manner in which they are protected from cross contamination.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food. [P]",
+  "inspection_id": "831462"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed staff donning gloves without handwashing. Education was provided and the corrective actions were taken. Ensure that staff remember to always wash their hands properly before donning gloves at all times.",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (A) After touching bare human body parts other than clean hands and clean, exposed portions of arms; (B) After using the toilet room; (C) After caring for or handling SERVICE ANIMALS or aquatic animals as specified in 2-403.11(B); (D) Except as specified in 2-401.11(B), after coughing, sneezing, using a handkerchief or disposable tissue, using TOBACCO PRODUCTS, eating, or drinking; (E) After handling soiled EQUIPMENT or UTENSILS; (F) During FOOD preparation, as often as necessary to remove soil and contamination and to prevent cross contamination when changing tasks; (G) When switching between working with raw FOOD and working with READY-TO-EAT FOOD; (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.",
+  "inspection_id": "831369"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a sani bucket sitting in the hand sink on the far end of the dish room. The PIC was made aware and the bucket was removed. Ensure that the hand sinks within the facility are always available and accessible at all times.",
+  "citation": "5-205.11",
+  "citation_text": "5-205.11 Using a Handwashing Sink. (A) A HANDWASHING SINK shall be maintained so that it is accessible at all times for EMPLOYEE use. (B) A HANDWASHING SINK may not be used for purposes other than handwashing. (C) An automatic handwashing facility shall be used in accordance with manufacturer’s instructions.",
+  "inspection_id": "831369"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT The following were observed during today’s inspection.\n1. The caulking on the hand sink behind the steak grill was observed coming off the wall. \n2. The tiles placement around the drainage system between the dish area and the cook line were observed broken.\n4. The caulking sealing the countertop around the dish machine was observed coming off the wall including containing soil accumulation.\n\nPIC was made aware. PIC assured inspector that the relevant repairs will be done. Ensure that these areas are sealed appropriately providing smooth and easily cleanable surfaces.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted.",
+  "inspection_id": "831369"
+ },
+ {
   "item": 8,
   "title": "Hands clean and properly washed.",
   "repeat": false,
