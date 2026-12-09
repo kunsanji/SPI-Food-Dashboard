@@ -1,5 +1,215 @@
 [
  {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed no certified food protection manager present during today’s inspection. The PIC stated that she has the certificate but could not  find it during the inspection. Ensure certificates are available for view at the next routine inspection.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "831906"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Raw shrimp was observed stored above fresh produce (pineapple). The PIC was informed of storage order policy and the items were rearranged. Ensure proper storage order is followed to prevent cross contamination.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "831906"
+ },
+ {
+  "item": 22,
+  "title": "Proper cold holding temperatures.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed cut tomatoes and TCS sauces to be stored on the counter in the kitchen. The PIC stated that the tomatoes and sauces are only placed on the counter during rush times. Education was conducted regarding proper cold holding and the tomatoes and sauces were moved to the cold holding unit. The inspector recommends using an ice bath in the future for holding cut tomatoes or sauces on the counter.",
+  "citation": "3-501.16(A)(2)",
+  "citation_text": "3-501.16(A)(2) Time/Temperature Control for Safety Food, Hot and Cold Holding. (A) Except during preparation, cooking, or cooling, or when time is used as the public health control as specified under §3-501.19, and except as specified under (B) and in (C) of this section, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be maintained:(2) At 5°C (41°F) or less.",
+  "inspection_id": "831906"
+ },
+ {
+  "item": 39,
+  "title": "Contamination prevented during food preparation, storage and display.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed boxes of single service items in the basement to be stored directly on the ground. The PIC was informed that food storage items must be kept at least 6 inches off the ground at all times. The facility has wire shelving for the basement that has not yet been installed. Inspector recommends plastic pallets for storage in the basement until the shelving is completed. Proper storage of single-service items will be inspected during the next routine visit.",
+  "citation": "3-305.11(A)",
+  "citation_text": "3-305.11(A) Food Storage. (A) Except as specified in (B) and (C) of this section, FOOD shall be protected from contamination by storing the FOOD: (1) In a clean, dry location; (2) Where it is not exposed to splash, dust, or other contamination; and (3) At least 15 cm (6 inches) above the floor.",
+  "inspection_id": "831906"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "Repeat Violation\nKitchen:\nCaulk hand sink to wall\n\nBathroom:  \nPaint bare wood\nRepair the broken FRP board.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "831906"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was no certified food protection manager present during today’s inspection. The PIC state that one person int he kitchen had a food handler. A discussion about having a CFPM present was held. Ensure that there is always a CFPM present at all times.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "831903"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following food contact surfaces were observed switch soil accumulation. \n1. The soda nozzles were observed with a build up of soiled accumulation.\n2. The coffee makers were observed with soil accumulation.\n\nThe PIC was made aware. The PIC said that the kitchen manager was not around and they were busy with the store, hence, the food contact surfaces mentioned above will be cleaned. The inspector will return to follow-up on the areas mentioned above at the undersigned date. Signage will be posted on the affected equipment until the cleaning has been done. Ensure that the soil accumulations are cleaned appropriately and the food contact surfaces sanitized.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "831903"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was no certified food protection manager (CFPM) present at the beginning of the inspection. The CFPM came at the  end of the inspection. Education was provided. Ensure that there is at least one CFPM present at all times.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "831900"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Multiple volunteers were observed donning gloves without washing their hands. Education was provided and the behavior was abolished. The PIC instructed the volunteers to wash their hands and put on new gloves. Ensure that proper handwashing and gloves usage procedures are followed at all times.",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (A) After touching bare human body parts other than clean hands and clean, exposed portions of arms; (B) After using the toilet room; (C) After caring for or handling SERVICE ANIMALS or aquatic animals as specified in 2-403.11(B); (D) Except as specified in 2-401.11(B), after coughing, sneezing, using a handkerchief or disposable tissue, using TOBACCO PRODUCTS, eating, or drinking; (E) After handling soiled EQUIPMENT or UTENSILS; (F) During FOOD preparation, as often as necessary to remove soil and contamination and to prevent cross contamination when changing tasks; (G) When switching between working with raw FOOD and working with READY-TO-EAT FOOD; (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.",
+  "inspection_id": "831900"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was no sanitizer available in the kitchen at the beginning of the inspection. A discussion was held with the PIC. The sanitizer was prepared. The chlorine sanitizer tested at 100 ppm. Ensure that there is always sanitizer available.",
+  "citation": "4-501.114(E)",
+  "citation_text": "4-501.114(E) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (E) If a chemical SANITIZER other than chlorine, iodine, or a quaternary ammonium compound is used, it shall be applied in accordance with the EPA-registered label use instructions.",
+  "inspection_id": "831900"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The coffee maker was observed with soil accumulation. The PIC was made aware. The Coffee maker was cleaned and sanitized. Ensure tht food contact surfaces are monitored, cleaned, and sanitized at a regular frequency",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "831900"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "(REPEAT x2) 2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager (CFPM) who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.\n\nA CFPM was not available at the facility during the inspection. This has become an ongoing issue during these inspections. Ensure that there is a CFPM available at all times that the kitchen is in use in the facility.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "831872"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.\n\nA food handler was observed to change gloves without hand washing. Education was conducted with the PIC and they were instructed to ensure that all food handlers wash their hands at appropriate times to prevent possible foodborne illnesses.",
+  "inspection_id": "831872"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch. \n\nResidual food debris was observed on the meat slicer in the kitchen. The observed debris was hard, indicating that it had been there for a significant amount of time. The PIC was instructed to maintain the food contact surfaces clean between uses moving forward. The equipment was cleaned during the inspection to correct.",
+  "inspection_id": "831872"
+ },
+ {
+  "item": 28,
+  "title": "Toxic substances properly identified, stored and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "7-102.11",
+  "citation_text": "7-102.11 Common Name. Working containers used for storing POISONOUS OR TOXIC MATERIALS such as cleaners and SANITIZERS taken from bulk supplies shall be clearly and individually identified with the common name of the material.\n\nTwo bottles were observed with chemicals in them and without labels. The kitchen manager was shown and the situation discussed. Labels were added to the bottles during the inspection to correct the immediate violation. Ensure that all chemicals are properly labeled at all times in the facility.",
+  "inspection_id": "831872"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "4-302.14",
+  "citation_text": "4-302.14 Sanitizing Solutions, Testing Devices. A test kit or other device that accurately measures the concentration in MG/L of SANITIZING solutions shall be provided.\n\nThe available test strips for the quat based sanitizers used in the facility were observed discolored during the inspection. When tested they did not produce the needed color change to fulfill their intended function. The PIC was shown and the situation discussed. They were instructed to replace the strips prior to the follow-up scheduled for this violation.",
+  "inspection_id": "831872"
+ },
+ {
+  "item": 58,
+  "title": "Allergen awareness training for CFPM",
+  "repeat": true,
+  "mentions_repeat": false,
+  "comment": "410 ILCS 625/3.07(b). Allergen awareness training. (b) Unless otherwise provided, all certified food service sanitation managers employed by a restaurant must receive or obtain training in basic allergen awareness principles within 30 days after employment and every 3 years thereafter.\n\nNone of the CFPMs employed by the facility currently had an allergen training certificate available during the inspection. The situation was discussed with the PIC and they were instructed to ensure that the CFPMs complete the training and maintain a copy of the certificates at the facility moving forward.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "831872"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "6-301.12",
+  "citation_text": "6-301.12 Hand Drying Provision. Each HANDWASHING SINK or group of adjacent HANDWASHING SINKS shall be provided with: (A) Individual, disposable towels.\n\nThe hand sink in the back of the facility near the ice machine was observed without paper towels. The kitchen manager was notified and refilled the dispenser during the inspection to correct. Ensure that all hand sinks are properly supplied at all times in the facility.",
+  "inspection_id": "831870"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch. \n\nThe fry slicer was observed soiled during the inspection. The kitchen manager was shown and disassembled it for cleaning to correct. Ensure that all food contact surfaces are maintained clean between uses in the facility.",
+  "inspection_id": "831870"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "4-501.114(A)",
+  "citation_text": "4-501.114(A) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11.\n\nThree sani buckets in the kitchen were observed at 0-100 ppm quat. The kitchen manager was shown and remade the buckets to correct. Ensure that all sanitizers are maintained at effective concentrations for food service at all times.",
+  "inspection_id": "831870"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": true,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. \n\nSeveral locations of the ceiling heave major dust build up. The PIC was instructed to clean and maintain clean prior to the next routine inspection. Ensure that all physical facilities are cleaned often enough to prevent soil accumulation.",
+  "inspection_id": "831870"
+ },
+ {
   "item": 36,
   "title": "Thermometers are provided and accurate.",
   "repeat": false,
