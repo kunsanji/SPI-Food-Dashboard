@@ -4,6 +4,156 @@
   "title": "Certified Food Protection Manager (CFPM).",
   "repeat": false,
   "mentions_repeat": false,
+  "comment": "The employee working at the time of the inspection did not have a food managers certification. There is only one individual who is food manager certified and that employee was not present on the premise. Ensure that there is at least two individuals who are food manager certified to cover all hours of operation.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "An employee was observed rinsing hands in the handwashing sink, skipping over the application of soap step. Discussed with the PIC that handwashing should be as followed: wet hands under warm running water, apply soap and lather hands (about 10-15 seconds), rinse hands under water, use a clean single service towel to dry hands, turn of faucet handle with used paper towel. Ensure that hands are washed properly. Will follow-up on December 21, 2026 to see that proper handwashing can be demonstrated.",
+  "citation": "2-301.12(B)",
+  "citation_text": "2-301.12(B) Cleaning Procedure. (B) FOOD EMPLOYEES shall use the following cleaning procedure in the order stated to clean their hands and exposed portions of their arms, including surrogate prosthetic devices for hands and arms: (1) Rinse under clean, running warm water; (2) Apply an amount of cleaning compound recommended by the cleaning compound manufacturer; (3) Rub together vigorously for at least 10 to 15 seconds while: (a) Paying particular attention to removing soil from underneath the fingernails during the cleaning procedure, and (b) Creating friction on the surfaces of the hands and arms or surrogate prosthetic devices for hands and arms, finger tips, and areas between the fingers; (4) Thoroughly rinse under clean, running warm water; and (5) Immediately follow the cleaning procedure with thorough drying using a method as specified under § 6-301.12.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": true,
+  "mentions_repeat": false,
+  "comment": "The PIC was observed rinsing dishes in the triple sink, skipping over the wash and sanitize step. Discussed the process of washing, rinsing, and sanitizing utensils and soiled dishes to be sure that physical debris is removed and that harmful microorganisms are killed. A sanitizer solution was prepared for the facility and tested at 300ppm (quat). Ensure that all food contact surfaces go through the wash, rinse, and sanitize cycle. Will follow-up December 21, 2026 to be sure that employees can demonstrate the process of sanitizing dishes.",
+  "citation": "4-702.11",
+  "citation_text": "4-702.11 Before Use After Cleaning. UTENSILS and FOOD-CONTACT SURFACES of EQUIPMENT shall be SANITIZED before use after cleaning.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": true,
+  "mentions_repeat": false,
+  "comment": "None of the TCS foods stored in house were date marked. The items contained deli meats, sliced cheeses, shredded lettuce, pizza toppings, etc. Discussed the importance of date marking and which items require date marking. Ensure that TCS foods stored in house are marked with the date of preparation and never held for longer than seven days. Will follow-up on December 21, 2026 to see that items are date marked.",
+  "citation": "3-501.17(A)",
+  "citation_text": "3-501.17(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (A) Except when PACKAGING FOOD using a REDUCED OXYGEN PACKAGING method as specified under § 3-502.12, and except as specified in (E) and (F) of this section, refrigerated, READY-TO-EAT, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and held in a FOOD ESTABLISHMENT for more than 24 hours shall be clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5C (41F) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 33,
+  "title": "Proper cooling methods used; adequate equipment for temperature control.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The mini cooler where the two slushie machines are being held had an ambient temperature of 53F. The temperature was measured using a probed thermometer. The cooler is holding sauces, cheese, and deli meat. The PIC switched the food from a nonfunctional cooler to a functional cooler. There is a new cooler available on site that will replace the current cooler. The facility plans to switch out coolers this evening. Ensure that cold holding equipment maintains a temperature of 41F or below. Will follow-up on December 21, 2026 to see that cooler is functional.",
+  "citation": "4-301.11",
+  "citation_text": "4-301.11 Cooling, Heating, and Holding Capacities. EQUIPMENT for cooling and heating FOOD, and holding cold and hot FOOD, shall be sufficient in number and capacity to provide FOOD temperatures as specified under Chapter 3.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The test strips that are available are for measuring chlorine based concentrations. Discussed with the PIC that if using a quaternary ammonia chemical to sanitize food contact surfaces, the proper test strips are required (quat). Ensure that quat test strips are purchased and used every time a new solution is prepared.",
+  "citation": "4-302.14",
+  "citation_text": "4-302.14 Sanitizing Solutions, Testing Devices. A test kit or other device that accurately measures the concentration in MG/L of SANITIZING solutions shall be provided.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 50,
+  "title": "Hot and cold water available; adequate pressure.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There wasn't any hot water available at the kitchen’s handwashing sink. The PIC adjusted a knob to allow hot water access to the sink. Discussed that hot water should always be available to ensure that hands are getting washed correctly. Be sure that all sinks are equipped with hot water.",
+  "citation": "5-103.11(B)",
+  "citation_text": "5-103.11(B) Capacity. (B) Hot water generation and distribution systems shall be sufficient to meet the peak hot water demands throughout the FOOD ESTABLISHMENT.",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 57,
+  "title": "Food handler training",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The employee working at the time of the inspection did not have a food handlers certificate. Discussed that all food employees must obtain at least a food handler certification is handling food or clean dishes. Ensure that all employees are food certified. \n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "832169"
+ },
+ {
+  "item": 5,
+  "title": "Procedures for responding to vomiting and diarrheal events.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed there to be no Norovirus cleanup procedure in the facility. Inspector provided the PIC with a copy of the Norovirus clean up procedure. The facility has bleach to complete the requirements for the Norovirus clean up procedure. Ensure the facility has a written procedure to handle vomit or diarrheal events and bleach or a bodily fluid clean up kit.",
+  "citation": "2-501.11",
+  "citation_text": "2-501.11 Clean-up of Vomiting and Diarrheal Events. A FOOD ESTABLISHMENT shall have written procedures for EMPLOYEES to follow when responding to vomiting or diarrheal events that involve the discharge of vomitus or fecal matter onto surfaces in the FOOD ESTABLISHMENT. The procedures shall address the specific actions EMPLOYEES must take to minimize the spread of contamination and the exposure of EMPLOYEES, consumers, FOOD, and surfaces to vomitus or fecal matter.[Pf]",
+  "inspection_id": "832116"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "The following was observed to be in disrepair:\nREPEAT: The leg of the prep table in the back of the house is broken and is wrapped in duck tape - causing the table to not be level. \n\nEnsure that equipment is maintained to be in good repair.",
+  "citation": "4-501.11(A)",
+  "citation_text": "4-501.11(A) Good Repair and Proper Adjustment. (A) EQUIPMENT shall be maintained in a state of repair and condition that meets the requirements specified under Parts 4-1 and 4-2. [C]",
+  "inspection_id": "832116"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The small counter top freezer on the service line was observed to have ice accumulation on the interior. Ensure that surfaces are kept free of dust, food, and other debris.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris. [C]",
+  "inspection_id": "832116"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The flooring tiles along the service line are in need of repair. There are cracked tiles and areas that are missing grout causing the floor to be uneven. Repair the tiles so the floor is smooth, durable and easily cleanable.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted. [C]",
+  "inspection_id": "832116"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed the mop head to be stored in the mop sink not hung to dry. PIC was made aware and the mop was moved to a hook to allow the mop to air dry. Ensure that after use mops are placed to allow the mop to air dry.",
+  "citation": "6-501.16",
+  "citation_text": "6-501.16 Drying Mops. After use, mops shall be placed in a position that allows them to air-dry without soiling walls, EQUIPMENT, or supplies. [C]",
+  "inspection_id": "832115"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed food debris and soil accumulation in the bottom of the preparation cooler on the service line. PIC was made aware and will instruct staff members to clean the cooler. Ensure that all physical facilities are cleaned frequently to avoid accumulation of soil and food debris.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing. [C]",
+  "inspection_id": "832115"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed the trash can in the women’s restroom to not have a lid. Ensure all restrooms used by women have a covered trash can for feminine hygiene products.",
+  "citation": "5-501.17",
+  "citation_text": "5-501.17 Toilet Room Receptacle, Covered. A toilet room used by females shall be provided with a covered receptacle for sanitary napkins. [C]",
+  "inspection_id": "832114"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
   "comment": "Inspector observed no certified food protection manager present during today’s inspection. The PIC stated that she has the certificate but could not  find it during the inspection. Ensure certificates are available for view at the next routine inspection.",
   "citation": "2-102.12(A)",
   "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
