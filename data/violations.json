@@ -4,6 +4,436 @@
   "title": "Food handler training",
   "repeat": false,
   "mentions_repeat": false,
+  "comment": "The facility could not produce a food handler certificate for 1 out of the 2 employees working at the time of the inspection. The PIC indicated that the facility is working to get more employees food handler certified. Ensure that all food employees obtain at least a food handler certificate. \n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "915836"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There wasn’t a sanitizer solution available despite the facility being in full operation. Discussed with the PIC and a solution was prepared and tested at 400ppm(quat) to correct the violation. Ensure that there is always a sanitizer solution present if preparing, handling, or serving food.",
+  "citation": "4-303.11(B)",
+  "citation_text": "4-303.11(B) Cleaning Agents and Sanitizers, Availability. (B) Except for those that are generated on-site at the time of use, chemical SANITIZERS that are used to sanitize EQUIPMENT and UTENSILS as specified under Part 4-7, shall be provided and available for use during all hours of operation.",
+  "inspection_id": "915835"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The two employees working at the time of the inspection were not food manager certified. Discussed with the PIC that at least one individual would need to be a certified food protection manager if business is in operation. Ensure that one CFPM is present during all hours of operation.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "915833"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There wasn’t any paper towels available at the kitchen’s handwashing sink. Discussed with the PIC and paper towels were provided to the dispenser to correct the violation. Ensure that all hand-sinks are equipped with paper towels to be sure that hands ware getting washed properly.",
+  "citation": "6-301.12",
+  "citation_text": "6-301.12 Hand Drying Provision. Each HANDWASHING SINK or group of adjacent HANDWASHING SINKS shall be provided with: (A) Individual, disposable towels; (B) A continuous towel system that supplies the user with a clean towel; or (C) A heated-air hand drying device; or (D) A hand drying device that employs an air-knife system that delivers high velocity, pressurized air at ambient temperatures.",
+  "inspection_id": "915833"
+ },
+ {
+  "item": 36,
+  "title": "Thermometers are provided and accurate.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There isn’t a thermometer to measure the ambient temperature in any of the coolers in house. Discussed with the PIC. Two hanging thermometers were given the PIC to place inside of the coolers and there was also one available to add to the additional cooler. Violation corrected. Ensure that ambient thermometers are available in all cold holding equipment to verify proper cold holding temps.",
+  "citation": "4-203.12",
+  "citation_text": "4-203.12 Temperature Measuring Devices, Ambient Air and Water. (A) Ambient air and water TEMPERATURE MEASURING DEVICES that are scaled in Celsius or dually scaled in Celsius and Fahrenheit shall be designed to be easily readable and accurate to ±1.5°C in the intended range of use. (B) Ambient air and water TEMPERATURE MEASURING DEVICES that are scaled only in Fahrenheit shall be accurate to ±3°F in the intended range of use.",
+  "inspection_id": "915833"
+ },
+ {
+  "item": 57,
+  "title": "Food handler training",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "None of the employees working at the time of the inspection were food handler certified. Discussed with the PIC that employees who handle clean dishes or food will need to at least obtain a food handler certificate. If employees aren’t food manager certified, then a food handler certificate is needed. \n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "915833"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The faucet of the triple sink in the kitchen was observed leaking. Discussed with the PIC. The PIC stated that the leak started last night and they are in the process of getting it repaired. Ensure the sink is repaired accordingly.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW.",
+  "inspection_id": "915754"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT The caulking on the triple sink was observed coming off breaking the sealing of the triple sink to the wall. PIC was made aware. Ensure that the caulking is redone providing a smooth and easily cleanable surface.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted.",
+  "inspection_id": "915754"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The inside of the ice machine is observed to have an accumulation of soil residue on the right side. A follow up is scheduled for 12/28/2026 to ensure that the inside of the ice machine has been cleaned. Ensure that food-contact surfaces are maintained clean to sight and touch.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "915717"
+ },
+ {
+  "item": 44,
+  "title": "Utensils, equipment, and linens: properly stored, dried, and handled.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "SECOND REPEAT: Inspector observed forks and spoons in Memory Care stored with food contact surfaces facing UPWARDS. This was discussed with the PIC, who stated they will mention it to the person in charge of the area. Ensure food-contact surfaces are stored in a manner to prevent potential bare hand or environmental contamination.",
+  "citation": "4-904.11(A)",
+  "citation_text": "4-904.11(A) Kitchenware and Tableware. (A) SINGLE-SERVICE and SINGLE-USE ARTICLES and cleaned and SANITIZED UTENSILS shall be handled, displayed, and dispensed so that contamination of FOOD and lip-contact surfaces is prevented. [C]",
+  "inspection_id": "915717"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The gasket of the middle door of the three-door cooler is observed to be cracked and needs replaced. This was shown and discussed with the PIC. Ensure that equipment is maintained in good repair.",
+  "citation": "4-501.11(A)",
+  "citation_text": "4-501.11(A) Good Repair and Proper Adjustment. (A) EQUIPMENT shall be maintained in a state of repair and condition that meets the requirements specified under Parts 4-1 and 4-2.",
+  "inspection_id": "915717"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following nonfood contact surfaces are observed to be in need of cleaning: \n\n1. The bottom of the three-door cooler in the kitchen. \n2. The fan covers of the three-door cooler in the kitchen. \n3. The bottom of the three-door freezer in the kitchen. \n\nThis was shown and discussed with the PIC. Ensure that nonfood contact surfaces are cleaned as often as necessary to prevent the accumulation of soil residues.",
+  "citation": "4-602.13",
+  "citation_text": "4-602.13 Nonfood-Contact Surfaces. NonFOOD-CONTACT SURFACES of EQUIPMENT shall be cleaned at a frequency necessary to preclude accumulation of soil residues.",
+  "inspection_id": "915717"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The following physical facilities are observed to be in need of repair: \n\n1. The table to the left of the dish machine is in need of being re-sealed to the wall. \n2. The handwashing sink in the kitchen is in need of being re-sealed to the wall. \n\nEnsure that the sealing is made to be smooth and easily cleanable. Ensure that physical facilities are maintained in good repair.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "915717"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is observed to not be a Certified Food Protection Manager (CFPM) present in the facility today. Ensure that there is always a CFPM in the facility during all hours of operation and food preparation.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "An employee was observed to wash their hands and not use a barrier to turn off the faucet before engaging in food preparation. CORRECTED- The employee was educated on proper handwashing procedures. Ensure that staff are educated to use a barrier when turning off the faucet after handwashing to avoid re-contaminating their hands.",
+  "citation": "2-301.12(C)",
+  "citation_text": "2-301.12(C) Cleaning Procedure. (C) To avoid recontaminating their hands or surrogate prosthetic devices, FOOD EMPLOYEES may use disposable paper towels or similar clean barriers when touching surfaces such as manually operated faucet handles on a HANDWASHING SINK or the handle of a restroom door.",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was observed to be raw, shelled eggs in the cooler above cut lettuce and bags of soup. CORRECTED- The raw eggs were moved to the bottom shelf of the cooler below the ready-to-eat food items. Ensure that food is protected from contamination during preparation, storage, holding, and display.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The employee warewashing dishes was only washing and rinsing dishes. The sanitizer compartment of the triple sink only had water and no sanitizer in it. CORRECTED- The employee was educated that dishes need to be washed, rinsed, and then sanitized. The other employee in the facility was knowledgeable on this. Bleach was added to the sanitizer sink and the sanitizer tested to be at a concentration of 100ppm. Ensure that staff are educated on washing, rinsing, and sanitizing food-contact surfaces.",
+  "citation": "4-702.11",
+  "citation_text": "4-702.11 Before Use After Cleaning. UTENSILS and FOOD-CONTACT SURFACES of EQUIPMENT shall be SANITIZED before use after cleaning.",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 36,
+  "title": "Thermometers are provided and accurate.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is observed to not be a probe thermometer available in the facility. This was discussed with the employees present. A follow up is scheduled for 12/29/2026 to ensure that a probe thermometer is available. Ensure that there is always a probe thermometer available in the facility to measure the internal temperatures of foods.",
+  "citation": "4-302.12",
+  "citation_text": "4-302.12 Food Temperature Measuring Devices. (A) FOOD TEMPERATURE MEASURING DEVICES shall be provided and readily accessible for use in ensuring attainment and maintenance of FOOD temperatures as specified under Chapter 3. (B) A TEMPERATURE MEASURING DEVICE with a suitable small-diameter probe that is designed to measure the temperature of thin masses shall be provided and readily accessible to accurately measure the temperature in thin FOODS such as MEAT patties and FISH filets.",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FIRST REPEAT- Inspector observed the gaskets of the standing cooler to contain an accumulation of debris. Ensure nonfood contain surfaces are cleaned at a frequency to prevent the accumulation of debris, which may contaminate foods of food contact surfaces.",
+  "citation": "4-602.13",
+  "citation_text": "4-602.13 Nonfood-Contact Surfaces. NonFOOD-CONTACT SURFACES of EQUIPMENT shall be cleaned at a frequency necessary to preclude accumulation of soil residues. [C]",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "Inspector observed multiple items in the physical facility in need of repair.\n\n1) THIRD REPEAT: The wall in the kitchen is missing caulking behind the rinse and wash portions of the triple sink. Ensure the sink is resealed to the wall to allow for a smooth, easily cleanable surface.\n2) THIRD REPEAT: The backsplash of the sink in the women’s restroom is bare wood. Paint or seal the bare wood so that it is smooth and easily cleanable.\nDue to the first two items being THIRD REPEAT violations, a follow up is scheduled for 12/29/2026 to ensure that these physical facilities have been repaired and the violations have been corrected. \n\n3) SECOND REPEAT: A gap exists between the mop sink and the wall directly to the left. Re-adhere the sink basin to the wall to prevent the entry and harborage of mold.\n4) FIRST REPEAT: The wall to the left of the hand washing sink in the men’s restroom contains holes and bare wood, where the previous soap dispenser was located. Fill holes and paint bare wood.\n\nEnsure physical facilities are maintained in proper repair.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair. [C]",
+  "inspection_id": "915713"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FIRST REPEAT VIOLATION: There was observed to be a cutting board stored behind the faucet of the triple sink. CORRECTED- The cutting board was placed in the sink to be washed, rinsed, and sanitized. Ensure that food-contact surfaces are stored in a manner that protects them from contamination.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "915708"
+ },
+ {
+  "item": 50,
+  "title": "Hot and cold water available; adequate pressure.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is observed to be no hot water available from the bathroom handwashing sink in the facility. A follow up is scheduled for 12/28/2026 to ensure that there is hot water available from the handwashing sink in the bathroom. Ensure that all sinks always have hot and cold water available from them.",
+  "citation": "5-103.11(B)",
+  "citation_text": "5-103.11(B) Capacity. (B) Hot water generation and distribution systems shall be sufficient to meet the peak hot water demands throughout the FOOD ESTABLISHMENT.",
+  "inspection_id": "915708"
+ },
+ {
+  "item": 57,
+  "title": "Food handler training",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "SECOND REPEAT VIOLATION: Observed that employees do not have food handler certificates. All food handlers who do not have CFPM certificates must obtain training in basic food handling principles. Ensure that all required employees obtain food handler certificates by the next routine inspection. \n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "915708"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed the trash can in the restroom to not have a lid. All toilet rooms used by women need a covered trash can to discard feminine hygiene products. Ensure that all restrooms used by females have a trash can with a lid.",
+  "citation": "5-501.17",
+  "citation_text": "5-501.17 Toilet Room Receptacle, Covered. A toilet room used by females shall be provided with a covered receptacle for sanitary napkins. [C]",
+  "inspection_id": "915700"
+ },
+ {
+  "item": 22,
+  "title": "Proper cold holding temperatures.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Foods in the expo prep cooler and left prep cooler were observed out of temperature. The ambient temperature of the expo prep cooler was 54F, sour cream was probed at 55F and marina was probed at 58F. The prep cooler on the left side of the cook line had an ambient temperature of 53F, diced tomatoes were probed at 53F. PIC stated the food had been placed in the cooler around 10:40 am all food items in these cooler will be used or discarded by 2:40 pm. Inspector contact information has been provided to the facility. If the equipment gets serviced the facility will contact the inspector for a spot check. A follow up has been scheduled for Friday, December 18, 2026.  Ensure that equipment is cold holding food items at or below 41F.",
+  "citation": "3-501.16(A)(2)",
+  "citation_text": "3-501.16(A)(2) Time/Temperature Control for Safety Food, Hot and Cold Holding. (A) Except during preparation, cooking, or cooling, or when time is used as the public health control as specified under §3-501.19, and except as specified under (B) and in (C) of this section, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be maintained:(2) At 5°C (41°F) or less. [P]",
+  "inspection_id": "915699"
+ },
+ {
+  "item": 52,
+  "title": "Sewage and waste water properly disposed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed a wastewater leak to be coming from the drainage line of the triple sink. The leak is below the left-most “wash” basin. Plumbing must be maintained in good repair to prevent cross-contamination. Repair parts have been ordered, but all necessary components have not been received to complete repairs yet.  Inspector will follow up to ensure that repairs are completed.",
+  "citation": "5-402.13",
+  "citation_text": "5-402.13 Conveying Sewage. SEWAGE shall be conveyed to the point of disposal through an APPROVED sanitary SEWAGE system or other system, including use of SEWAGE transport vehicles, waste retention tanks, pumps, pipes, hoses, and connections that are constructed, maintained, and operated according to LAW. [P]",
+  "inspection_id": "915693"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "5-205.11",
+  "citation_text": "5-205.11 Using a Handwashing Sink. (A) A HANDWASHING SINK shall be maintained so that it is accessible at all times for EMPLOYEE use. \n\nOn arrival the hand sink next to the three part sink had a mop bucket and several boxes sitting in front of it blocking access and use. Before addressing it directly the GM had the manager remove the items. A conversation took place with the PIC about the situation. Ensure that the hand sinks are maintained accessible at all times in the facility.",
+  "inspection_id": "915688"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "4-702.11",
+  "citation_text": "4-702.11 Before Use After Cleaning. UTENSILS and FOOD-CONTACT SURFACES of EQUIPMENT shall be SANITIZED before use after cleaning.\n\nOn arrival the dish machine was observed to not produce a color change on the inspector’s sanitizer test strips. Investigation revealed that the bucket of concentrate had run out. This was replaced and the machine primed to correct. The machine was registering at correct concentrations by the end of the inspection. Ensure that all sanitizer steps are taking place correctly at all times in the facility.",
+  "inspection_id": "915688"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "6-202.15(A)",
+  "citation_text": "6-202.15(A) Outer Openings, Protected. (A) Outer openings of a FOOD ESTABLISHMENT shall be protected against the entry of insects and rodents by: (1) Filling or closing holes and other gaps along floors, walls, and ceilings; (2) Closed, tight-fitting windows; and (3) Solid, self-closing, tight-fitting doors. \n\nThe door into the storage shed behind the facility was observed with a gap of approximately an inch at the bottom. The PIC was shown and instructed to provide a method to close the gap and ensure that pest cannot enter in the future. Ensure that all outer openings are maintained in such a way as to prevent the entrance of pests.",
+  "inspection_id": "915688"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "6-501.111(C)",
+  "citation_text": "6-501.111(C) Controlling Pests. The PREMISES shall be maintained free of insects, rodents, and other pests. The presence of insects, rodents, and other pests shall be controlled to eliminate their presence on the PREMISES by: (C) Using methods, if pests are found, such as trapping devices or other means of pest control as specified under §§ 7-202.12, 7-206.12, and 7-206.13.\n\n1) Approximately 7-9 fruit/drain flies were observed in the facility during the inspection. 2) Approximately six ants were observed on the wall across from the cook line during the inspection. The PIC was shown both situations during the inspection and instructed to contact their pest control agency for maintenance. A follow up is being set for one month to allow for chemical to be applied and take affect.",
+  "inspection_id": "915688"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. \n\nThe floors throughout the facility were observed soiled during this inspection, specifically under shelving and along the walls. Much of the observed filth appeared long standing. The PIC was shown several locations and instructed to clean and maintain clean moving forward.",
+  "inspection_id": "915688"
+ },
+ {
+  "item": 6,
+  "title": "Proper eating, tasting, drinking, or tobacco use.",
+  "repeat": true,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "2-401.11(B)",
+  "citation_text": "2-401.11(B) Eating, Drinking, or Using TOBACCO PRODUCTS.(B) A FOOD EMPLOYEE may drink from a closed BEVERAGE container if the container is handled to prevent contamination of: (1) The EMPLOYEE'S hands; (2) The container; and (3) Exposed FOOD; clean EQUIPMENT, UTENSILS, and LINENS; and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES. [C]\n\nMultiple employee drinks were observed in the kitchen stored on counters, cutting boards and shelves. None were observed with lid/straw combinations. The situation was discussed with the PIC and they were instructed to ensure that all employee drinks are lid/straw combos so that the hands and lips are not in the same contact points. These drinks should also be stored away from food service to ensure that consumption is not happening where contamination of foods or food contact surfaces is a concern.",
+  "inspection_id": "915684"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (A) After touching bare human body parts other than clean hands and clean, exposed portions of arms; (B) After using the toilet room; (C) After caring for or handling SERVICE ANIMALS or aquatic animals as specified in 2-403.11(B); (D) Except as specified in 2-401.11(B), after coughing, sneezing, using a handkerchief or disposable tissue, using TOBACCO PRODUCTS, eating, or drinking; (E) After handling soiled EQUIPMENT or UTENSILS; (F) During FOOD preparation, as often as necessary to remove soil and contamination and to prevent cross contamination when changing tasks; (G) When switching between working with raw FOOD and working with READY-TO-EAT FOOD; (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.\n\n1) An employee was observed to consume a drink and then move back to food service without hand washing/glove change. 2) An employee was observed to don gloves without hand washing after using their phone and prior to food service.  Education was conducted with the PIC and they were instructed to review hand washing procedures with staff and ensure that hand washing takes place at all times it is required in the facility moving forward.",
+  "inspection_id": "915684"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "4-303.11(B)",
+  "citation_text": "4-303.11(B) Cleaning Agents and Sanitizers, Availability. (B) Chemical SANITIZERS that are used to sanitize EQUIPMENT and UTENSILS as specified under Part 4-7, shall be provided and available for use during all hours of operation.\n\nOn arrival and through the walk through there was not a sanitizer ready for use in the kitchen. The PIC was asked and a bucket was made to correct. Ensure that there are sanitizers ready for use and available at all times that foods and food contact surfaces are handled/prepared in the facility.",
+  "inspection_id": "915684"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed there to be no sanitizer bucket available in the kitchen. PIC was made aware and instructed a staff member to make a bucket of sanitizer for the kitchen. The sanitizer bucket tested at 100 ppm for chlorine on the inspectors test strip. Ensure there is chemical sanitizer solution made and available during all times of food preparation and service.",
+  "citation": "4-501.114(A)",
+  "citation_text": "4-501.114(A) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (A) A chlorine solution shall have a minimum temperature based on the concentration and PH of the solution as listed in the chart in 4-501.114 (A). [P]",
+  "inspection_id": "915679"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed soil accumulation on both of the soda nozzles at the bar. PIC was made aware and sanitized the nozzles. Ensure that equipment is clean frequently to avoid soil accumulation.",
+  "citation": "4-602.11(E)",
+  "citation_text": "4-602.11(E) Equipment Food-Contact Surfaces and Utensils. (E) Except when dry cleaning methods are used as specified under § 4-603.11, surfaces of UTENSILS and EQUIPMENT contacting FOOD that is not TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be cleaned: (1) At any time when contamination may have occurred; (2) At least every 24 hours for iced tea dispensers and CONSUMER self service UTENSILS such as tongs, scoops, or ladles; (3) Before restocking CONSUMER self-service EQUIPMENT and UTENSILS such as condiment dispensers and display containers; and (4) In EQUIPMENT such as ice bins and BEVERAGE dispensing nozzles and enclosed components of EQUIPMENT such as ice makers, cooking oil storage tanks and distribution lines, BEVERAGE and syrup dispensing lines or tubes, coffee bean grinders, and water vending EQUIPMENT: (a) At a frequency specified by the manufacturer, or (b) Absent manufacturer specifications, at a frequency necessary to preclude accumulation of soil or mold. [C]",
+  "inspection_id": "915679"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed a pan of thawed salmon filets date marked 12-3-2026. Discussed with PIC. PIC stated the date marking sticker had not been changed when the salmon was put out. The date marking was changed to the accurate date. There was also a container of green beans dated 11-27-2026. The green beans were voluntarily discarded. Ensure that all ready to eat foods are date marked on the day of preparation and kept for no more than seven days.",
+  "citation": "3-501.17(A)",
+  "citation_text": "3-501.17(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (A) Except when PACKAGING FOOD using a REDUCED OXYGEN PACKAGING method as specified under § 3-502.12, and except as specified in (E) and (F) of this section, refrigerated, READY-TO-EAT, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and held in a FOOD ESTABLISHMENT for more than 24 hours shall be clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5C (41F) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1. [Pf]",
+  "inspection_id": "915679"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the caulking along the mop sink to be in disrepair. Inspector suggests adding more caulking along the wall where the mop sink is attached. Ensure the caulking is replaced prior to the next routine inspection.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "915679"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "No soap present at the back handwashing sink (near the walk-in coolers). There was no soap bottle present in the wall-mounted dispenser.  CORRECTED- PIC provided soap. Ensure soap, paper towels, and hot running water are always available at all handwashing sinks.",
+  "citation": "6-301.11",
+  "citation_text": "6-301.11 Handwashing Cleanser, Availability. Each HANDWASHING SINK or group of 2 adjacent HANDWASHING SINKS shall be provided with a supply of hand cleaning liquid, powder, or bar soap. [P]",
+  "inspection_id": "915678"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Several peelers and crinkle cutters with an accumulation of food debris were observed stored on the wall near the back handwashing sink and prep area. CORRECTED- PIC removed soiled equipment from clean storage and took it to the dish area to soak prior to being washed, rinsed, and sanitized. Ensure utensils are clean, sanitized, and free of food debris or soil accumulation prior to putting them away for storage.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch. [Pf]",
+  "inspection_id": "915678"
+ },
+ {
+  "item": 35,
+  "title": "Approved thawing methods used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed thawed tuna sealed in reduced oxygen packaging in the sushi cooler. The label indicates that the food must be removed from a reduced oxygen environment upon thawing. CORRECTED- Education was conducted and the package was opened. Ensure all fish in reduced oxygen packaging are vented when moved into thawing.",
+  "citation": "3-501.13(E)",
+  "citation_text": "3-501.13(E) Thawing. Except as specified in (D) of this section, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be thawed: (E) REDUCED OXYGEN PACKAGED FISH that bears a label indicating that it is to be kept frozen until time of use shall be removed from the reduced oxygen environment: (1) Prior to its thawing under refrigeration as specified in (A) of this section; or (2) Prior to, or Immediately upon completion of, its thawing using procedures specified in (B) of this section. [Pf]",
+  "inspection_id": "915678"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "-Food debris accumulation was observed in the tracks of the sushi cooler doors. Clean tracks as often as necessary to prevent soil accumulation.\n-Excessive grease accumulation observed on the ventilation baffles above the fryer. Discussed additional in-house cleanings between professional ventilation services. Clean baffles to prevent accumulation.\nSECOND REPEAT: Inspector observed an accumulation of rust on the shelves of the walk in cooler. Discussed either cleaning/repainting, or replacing the shelves. Ensure nonfood contact surfaces are cleaned at a frequency to prevent the accumulation of debris, and designed to be smooth and easily cleanable.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris.[C]",
+  "inspection_id": "915678"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "-Low grout observed in the dish area, between the front and back prep areas near the dish area, and near the walk-in coolers. Low grout is allowing soil accumulation and water ponding. Repair low grout.\n-A floor trim tile is missing near the walk-in cooler. Replace missing trim tile to seal wall to floor.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair. [C]",
+  "inspection_id": "915678"
+ },
+ {
+  "item": 57,
+  "title": "Food handler training",
+  "repeat": false,
+  "mentions_repeat": false,
   "comment": "There were a couple food handler certificates that were observed expired. Discussed with the PIC. Ensure that all food handler certificates are valid if employees are handling food or clean dishes. \n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
   "citation": "",
   "citation_text": "",
