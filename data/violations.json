@@ -1,5 +1,215 @@
 [
  {
+  "item": 58,
+  "title": "Allergen awareness training for CFPM",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The facility couldn’t produce any allergen certificates for the certified food protection managers on site. Discussed that an allergen certificate is needed for all high risk establishments. One printed certificate is sufficient. Ensure that one of the certified food protection managers obtain an allergen certificate by the next routine inspection. \n\n410 ILCS 625/3.07(b). Allergen awareness training. (b) Unless otherwise provided, all certified food service sanitation managers employed by a restaurant must receive or obtain training in basic allergen awareness principles within 30 days after employment and every 3 years thereafter. Training programs must be accredited by the American National Standards Institute or another reputable accreditation agency under the ASTM International E2659-09 (Standard Practice for Certificate Programs). There is no limit to how many times an employee may take the training.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "916040"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed shell eggs to be stored directly above juice in the upright cooler. The person in charge (PIC) was informed and the eggs were removed from the cooler for preparation. Ensure raw animal products are stored below ready to eat foods to prevent cross contamination.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "916032"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The inspector observed staff washing and sanitizing dishes without a rinse basin. The inspector informed staff that all three basins must be filled and used for proper ware-washing. The triple sink was properly prepared during today’s visit.",
+  "citation": "4-501.115",
+  "citation_text": "4-501.115 Manual Warewashing Equipment, Chemical Sanitization Using Detergent-Sanitizers. If a detergent-SANITIZER is used to SANITIZE in a cleaning and SANITIZING procedure where there is no distinct water rinse between the washing and SANITIZING steps, the agent applied in the SANITIZING step shall be the same detergent-SANITIZER that is used in the washing step.",
+  "inspection_id": "916032"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a leak in the plumbing of the handwashing sink at the bar. In addition, the faucet on the sink in the far left corner of the bar was missing. PIC labeled the sink with an “OUT OF ORDER” signage. The PIC assured inspector that the relevant repairs will be done. Ensure that the plumbing at the above mention sinks are in good repair.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW.",
+  "inspection_id": "916031"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Upon arrival, the inspector observed a leak from the roof in the lobby area. The PIC told inspector that the necessary actions are being taken. Ensure that the leak is repaired.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair.",
+  "inspection_id": "916031"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Upon arrival there was a pan of chicken breasts being thawed in the handwashing sink. The cook removed the pan of chicken breasts placed it in the triple sink. The cook then cleaned the handwashing sink with scrubbing pad then proceeded to wash his hands at the handwashing sink. Ensure the handwashing sink is dedicated to handwashing only no other process should be conducted in the handwashing sink.",
+  "citation": "5-205.11",
+  "citation_text": "5-205.11 Using a Handwashing Sink. (A) A HANDWASHING SINK shall be maintained so that it is accessible at all times for EMPLOYEE use. (B) A HANDWASHING SINK may not be used for purposes other than handwashing. (C) An automatic handwashing facility shall be used in accordance with manufacturer’s instructions. [Pf]",
+  "inspection_id": "916027"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The sanitizer bucket at the bar tested at 50ppm for quaternary ammonia on the inspector's test strip. PIC was made aware and mentioned the sanitizer bucket was made that morning. PIC stated the sanitizer bucket is usually replaced after lunch service. The sanitizer bucket was remade and tested at 200ppm on the inspector’s test strip. Ensure that chemical sanitizer solution concentrations are monitored and maintained at the manufactures guidelines.",
+  "citation": "4-501.114(C)",
+  "citation_text": "4-501.114(C) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (C) A quaternary ammonium compound solution shall: (1) Have a minimum temperature of 24°C (75°F), (2) Have a concentration as specified under § 7-204.11 and as indicated by the manufacturer's use directions included in the labeling, and (3) Be used only in water with 500 MG/L hardness or less or in water having a hardness no greater than specified by the EPA-registered label use instructions. [P]",
+  "inspection_id": "916027"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT: Inspectors observed a dried on spill of food residue inside the microwave in the kitchen. PIC was informed and will direct staff to clean the microwave to correct the violation. Ensure that surfaces and equipment are cleaned frequently to avoid accumulation of soil and debris.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris.[C]",
+  "inspection_id": "916027"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT: Inspectors observed the mop to be stored on the floor near the mop sink. PIC was made aware and the mop was moved to have the bristles hanging to dry. Ensure that mops are positioned to allow them to air dry.",
+  "citation": "6-501.16",
+  "citation_text": "6-501.16 Drying Mops. After use, mops shall be placed in a position that allows them to air-dry without soiling walls, EQUIPMENT, or supplies. [C]",
+  "inspection_id": "916027"
+ },
+ {
+  "item": 56,
+  "title": "Adequate ventilation and lighting; designated areas used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspectors observed the baffles of the ventilation hood in the kitchen to have been removed. The baffles were being cleaned by the kitchen staff. The ventilation hood was still on and food preparation was being conducted. Without the protection from the baffles, drips are likely to contaminate food, utensils and equipment. Ensure that the ventilation hood has drip prevention (baffles in place) during all times of food preparation and service.",
+  "citation": "4-204.11",
+  "citation_text": "4-204.11 Ventilation Hood Systems, Drip Prevention. Exhaust ventilation hood systems in FOOD preparation and WAREWASHING areas including components such as hoods, fans, guards, and ducting shall be designed to prevent grease or condensation from draining or dripping onto FOOD, EQUIPMENT, UTENSILS, LINENS, and SINGLE-SERVICE and SINGLE-USE ARTICLES. [C]",
+  "inspection_id": "916027"
+ },
+ {
+  "item": 21,
+  "title": "Proper hot holding temperatures.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "",
+  "citation": "3-501.16(A)(1)",
+  "citation_text": "3-501.16(A)(1) Time/Temperature Control for Safety Food, Hot and Cold Holding. (A) TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be maintained: (1) At 57°C (135°F) or above.\n\nThe chili in the split dispenser was observed with an internal temperature of 110F-120F. The PIC was consulted and instructed to have maintenance conducted on the equipment. The current batch was discarded during the inspection to correct the immediate concern and the chili will not be refilled until the temperature can be maintained above 135F. A follow up is being set for Monday to verify adjustment/repair is completed.",
+  "inspection_id": "916023"
+ },
+ {
+  "item": 9,
+  "title": "No bare-hand contact with RTE food or a pre-approved alternative procedure properly allowed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that there were unwrapped straws available for customer use at the bar. CORRECTED: PIC and staff were notified that food-contact surfaces should be protected from bare hand contact through a barrier, like replacing the unwrapped straws with wrapped straws, or only allowing staff to handle the straws with gloved hands and moved straws away from the customer area. Staff moved straws away from the counter so that only staff will handle the straws. PIC plans to purchase wrapped straws. Ensure that food-contact surfaces are protected from contamination from hands through barriers.",
+  "citation": "3-301.11(B)",
+  "citation_text": "3-301.11(B) Preventing Contamination from Hands. (B) Except when washing fruits and vegetables as specified under §3-302.15 or as specified in (D) and (E) of this section, FOOD EMPLOYEES may not contact exposed, READY-TO-EAT FOOD with their bare hands and shall use suitable UTENSILS such as deli tissue, spatulas, tongs, single-use gloves, or dispensing EQUIPMENT. [P]",
+  "inspection_id": "916018"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that the kitchen handwashing sink did not have paper towels. CORRECTED: PIC obtained paper towels and placed them on top of the paper towel dispenser. PIC also contacted repair person about getting paper towel dispenser repaired. Ensure warm running water, soap, and paper towels are always available at hand washing sinks to ensure proper hand washing.",
+  "citation": "6-301.12",
+  "citation_text": "6-301.12 Hand Drying Provision. Each HANDWASHING SINK or group of adjacent HANDWASHING SINKS shall be provided with: (A) Individual, disposable towels; (B) A continuous towel system that supplies the user with a clean towel; or (C) A heated-air hand drying device; or (D) A hand drying device that employs an air-knife system that delivers high velocity, pressurized air at ambient temperatures. [Pf]",
+  "inspection_id": "916018"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed chicken being stored above cooked chicken salad in the prep cooler, eggs stored over salad mix in a standing cooler. CORRECTED: PIC and staff moved the chicken below chicken salad, and moved the eggs so that they were next to the salad mix instead of on top of the salad mix. Inspector discussed storage order with PIC and staff, that foods should be stored in order of final cooking temperature to avoid contamination, with “ready to eat” (RTE) food items which require no additional cooking or cleaning on top, and raw animal proteins on the bottom. If any contamination were to occur (i.e. drips) the higher final cooking temperatures of the items below will kill any potential pathogens. Ensure items are stored by final cooking temperature: RTE food (no cooking or washing needed), over unwashed produced (no cooking needed, but washing still needed), over raw egg products (requires cooking), over raw fish (135-145 F), over whole beef or pork (145 F), over ground meat (155 F), over chicken and poultry (165 F).",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food. [P]",
+  "inspection_id": "916018"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that the bar sanitizing bucket had a too low concentration of quaternary ammonium (< 100 ppm). CORRECTED: PICs were notified and it was determined that the triple sink sanitizing hose needs to run for a few seconds to clear out the lines before the bucket is being filled, as there may be more water than sanitizer at first if the hose has been sitting idle between uses. The sanitizing bucket was remade and measured at a safe and effective concentration of ammonium, 200ppm. Inspector and PICs also discussed proper water temperature for quaternary ammonium solutions - lukewarm water between 65-75 F. Ensure that sanitizing chemicals are used per manufacturer’s instructions: a concentration between 200-400ppm of quaternary ammonium.",
+  "citation": "4-501.114(C)",
+  "citation_text": "4-501.114(C) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (C) A quaternary ammonium compound solution shall: (1) Have a minimum temperature of 24°C (75°F), (2) Have a concentration as specified under § 7-204.11 and as indicated by the manufacturer's use directions included in the labeling, and (3) Be used only in water with 500 MG/L hardness or less or in water having a hardness no greater than specified by the EPA-registered label use instructions. [P]",
+  "inspection_id": "916018"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "(i) 1ST REPEAT: Observed the ceiling tiles in the dry storage to have water damage. PIC was notified. Replace these damaged tiles with ones that are intact, smooth, and easily cleanable.\n(ii) 1ST REPEAT: Observed the ceiling in the walk-in cooler is soiled with dust and soil residues soil and should be cleaned. Inspector also observed that the paint is peeling and there is some wood that needs sealing. PIC was notified.\n(iii) Observed the soda gun nozzle holder to be damaged and no longer smooth and easily cleanable. PIC was notified and plans to replace it.\nEnsure that all materials for indoor floors, walls, and ceiling surfaces, are smooth, durable, and easily cleanable.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted. [C]",
+  "inspection_id": "916018"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed a mop sitting in dirty water in the mop bucket. CORRECTED: PICs were notified and water was discarded. Inspector and PICs discussed that mops should be allowed to drip dry or air-dry between or after uses to prevent mildew. This can be done by placing the mop head in the upper basket of the mop bucket or hung above a mop sink. Ensure that mops are allowed to air-dry between uses.",
+  "citation": "6-501.16",
+  "citation_text": "6-501.16 Drying Mops. After use, mops shall be placed in a position that allows them to air-dry without soiling walls, EQUIPMENT, or supplies. [C]",
+  "inspection_id": "916018"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Overall, the facility could use some deep cleaning. Floors throughout the facility were observed with general debris in the walk in cooler, behind the counter, and the storage areas. Can rings, card board boxes, empty soda cans, and various waste products that appear to have been incorrectly discarded were observed on the floors of the facility. Discussed and shown to PIC. Ensure that physical facilities are cleaned and maintained in a manner that prevents debris accumulation.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "916016"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Daylight is visible along the lower edge of the back door. Ensure that all outer openings are protected by solid, tight-fitting doors. Add weather stripping or otherwise seal the back door to eliminate the gap.",
+  "citation": "6-202.15(A)",
+  "citation_text": "6-202.15(A) Outer Openings, Protected. (A) Except as specified in (B), (C), and (E) and under (D) of this section, outer openings of a FOOD ESTABLISHMENT shall be protected against the entry of insects and rodents by: (1) Filling or closing holes and other gaps along floors, walls, and ceilings; (2) Closed, tight-fitting windows; and (3) Solid, self-closing, tight-fitting doors. [C]",
+  "inspection_id": "915913"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Soil accumulation & food spills observed in the bottoms of the back storage cooler and freezer. Clean equipment to eliminate soil accumulation.",
+  "citation": "4-602.13",
+  "citation_text": "4-602.13 Nonfood-Contact Surfaces. NonFOOD-CONTACT SURFACES of EQUIPMENT shall be cleaned at a frequency necessary to preclude accumulation of soil residues. [C]",
+  "inspection_id": "915913"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The womens restroom does not have a trash can with a lid. Provide a trash can with lid.",
+  "citation": "5-501.17",
+  "citation_text": "5-501.17 Toilet Room Receptacle, Covered. A toilet room used by females shall be provided with a covered receptacle for sanitary napkins. [C]",
+  "inspection_id": "915913"
+ },
+ {
   "item": 57,
   "title": "Food handler training",
   "repeat": false,
