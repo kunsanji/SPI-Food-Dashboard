@@ -1,5 +1,185 @@
 [
  {
+  "item": 36,
+  "title": "Thermometers are provided and accurate.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was observed to not be a probe thermometer available. The operator is only set up for four hours for today's event. There are probe thermometers available on their mobile unit that they will bring for tomorrow's event. Discussed making sure to always have one available.",
+  "citation": "4-302.12",
+  "citation_text": "4-302.12 Food Temperature Measuring Devices. (A) FOOD TEMPERATURE MEASURING DEVICES shall be provided and readily accessible for use in ensuring attainment and maintenance of FOOD temperatures as specified under Chapter 3. (B) A TEMPERATURE MEASURING DEVICE with a suitable small-diameter probe that is designed to measure the temperature of thin masses shall be provided and readily accessible to accurately measure the temperature in thin FOODS such as MEAT patties and FISH filets.",
+  "inspection_id": "916255"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed an accumulation of ice on the floor and near the condenser fan in the walk in freezer. PIC was made aware and stated he will have staff clean up the ice accumulation in the walk in cooler. Ensure that surfaces are cleaned frequently to avoid accumulation of soil and other debris.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris. [C]",
+  "inspection_id": "916055"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a hole in the wall near the mop sink area. PIC was made aware and stated the hole was made during the installation of a faucet but the faucet needed to be installed on the adjacent wall. Ensure the wall is repaired prior to the next routine inspection.",
+  "citation": "6-501.11",
+  "citation_text": "6-501.11 Repairing. PHYSICAL FACILITIES shall be maintained in good repair. [C]",
+  "inspection_id": "916054"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "REPEAT- The PIC is not a Certified Food Protection Manager. This was discussed with the PIC. Ensure that a CFPM is available to cover all hours of operation.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "916052"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FOURTH REPEAT- The Person-In-Charge (PIC) is not a Certified Food Protection Manager. The PIC stated that they will be working on taking it. The owner’s daughter recently obtained theirs, but was not present during the inspection. Ensure that there is always a CFPM in the facility during all hours of operation and food preparation.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 8,
+  "title": "Hands clean and properly washed.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "SECOND REPEAT- An employee washed the sanitizer bucket out and prepared a new one, then proceeded to change their gloves without handwashing to make food. CORRECTED- The employee was educated that they need to wash their hands before donning new gloves when switching tasks. Ensure that employees are educated on the appropriate times on when to wash their hands.",
+  "citation": "2-301.14",
+  "citation_text": "2-301.14 When to Wash. FOOD EMPLOYEES shall clean their hands and exposed portions of their arms as specified under § 2-301.12 immediately before engaging in FOOD preparation including working with exposed FOOD, clean EQUIPMENT and UTENSILS, and unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES and: (A) After touching bare human body parts other than clean hands and clean, exposed portions of arms; (B) After using the toilet room; (C) After caring for or handling SERVICE ANIMALS or aquatic animals as specified in 2-403.11(B); (D) Except as specified in 2-401.11(B), after coughing, sneezing, using a handkerchief or disposable tissue, using TOBACCO PRODUCTS, eating, or drinking; (E) After handling soiled EQUIPMENT or UTENSILS; (F) During FOOD preparation, as often as necessary to remove soil and contamination and to prevent cross contamination when changing tasks; (G) When switching between working with raw FOOD and working with READY-TO-EAT FOOD; (H) Before donning gloves to initiate a task that involves working with FOOD; and (I) After engaging in other activities that contaminate the hands.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 9,
+  "title": "No bare-hand contact with RTE food or a pre-approved alternative procedure properly allowed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "An employee was observed to top cooked fried rice with green onions to serve to a customer. CORRECTED- The employee was educated that they need to use a single-use glove or a utensil to handle ready-to-eat food items. Ensure that a suitable barrier is used when handling ready-to-eat food items to prevent contamination to food from bare-hand contact.",
+  "citation": "3-301.11(B)",
+  "citation_text": "3-301.11(B) Preventing Contamination from Hands. (B) Except when washing fruits and vegetables as specified under §3-302.15 or as specified in (D) and (E) of this section, FOOD EMPLOYEES may not contact exposed, READY-TO-EAT FOOD with their bare hands and shall use suitable UTENSILS such as deli tissue, spatulas, tongs, single-use gloves, or dispensing EQUIPMENT.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "SECOND REPEAT- There was observed to be an open package of mint leaves mixed in with packages of raw fish in the bottom of the preparation cooler. There was also two packages of concentrated noodle soup under this container of raw fish. CORRECTED- The mint was moved out of the container of packages of raw fish and the concentrated noodle soup packages were moved to be on the top shelf. Ensure that staff are educated on proper storage order to prevent contamination to food.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FIRST REPEAT- There is a container of eggrolls that is observed to be uncovered in the chest freezer. When opening the chest freezer door, there is frost from the door that is falling onto the wontons. This was discussed with the PIC. \n\nNoodles are soaked in water in uncovered containers by the cook-line. There was observed to be a fly in one of the containers of noodles. The water that the fly was in was discarded. It was discussed to cover these containers to prevent contamination to the noodles. \n\nEnsure that food is stored in covered containers, wrappings, or packages to protect them from contamination.",
+  "citation": "3-302.11(A)(4)",
+  "citation_text": "3-302.11(A)(4) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (4) Except as specified under Subparagraph 3-501.15(B)(2) and in (B) of this section, storing the food in packages, covered containers, or wrappings.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was observed to be multiple containers of undated dumpling sauces that the PIC stated were made four days ago. CORRECTED- The PIC dated the containers during the inspection. Ensure that TCS foods that are opened or prepared in-house are date-marked, with day 1 being the date of opening or preparation and the item being discarded by the end of the 7th day (think day 1 + 6 days).",
+  "citation": "3-501.17(A)",
+  "citation_text": "3-501.17(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (A) Except when PACKAGING FOOD using a REDUCED OXYGEN PACKAGING method as specified under § 3-502.12, and except as specified in (E) and (F) of this section, refrigerated, READY-TO-EAT, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and held in a FOOD ESTABLISHMENT for more than 24 hours shall be clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5C (41F) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 35,
+  "title": "Approved thawing methods used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There were packages of Reduced Oxygen Packaged (ROP) salmon in the bottom of the preparation cooler that were observed to be in its package still. CORRECTED- The PIC and employee were both educated that ROP fish needs to be removed from packaging, or have a slit cut in it, before thawing to remove it from the ROP environment. The employee cut a slit into each package of thawed fish. Ensure that employees are educated on proper thawing procedures.",
+  "citation": "3-501.13(E)",
+  "citation_text": "3-501.13(E) Thawing. Except as specified in (D) of this section, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be thawed: (E) REDUCED OXYGEN PACKAGED FISH that bears a label indicating that it is to be kept frozen until time of use shall be removed from the reduced oxygen environment: (1) Prior to its thawing under refrigeration as specified in (A) of this section; or (2) Prior to, or Immediately upon completion of, its thawing using procedures specified in (B) of this section.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is tape that is observed to be being used to hold together the lid of the large chest freezer. This was discussed with the PIC. Tape is not an approved repair mechanism. The lid needs to be properly repaired and the tape needs to be removed to allow the lid to be smooth and easily cleanable. Ensure that equipment is maintained in good repair.",
+  "citation": "4-501.11(A)",
+  "citation_text": "4-501.11(A) Good Repair and Proper Adjustment. (A) EQUIPMENT shall be maintained in a state of repair and condition that meets the requirements specified under Parts 4-1 and 4-2.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FIRST REPEAT- The sanitizer bucket that was present was made using the Purell sanitizer, according to the employee in the kitchen. The facility does not have test strips for the Purell sanitizer, but have both Chlorine and Quaternary ammonium sanitizer test strips and sanitizer. CORRECTED- The bucket was remade using the Quaternary ammonium sanitizer tablets and tested to be at 400ppm. Ensure that the use of Purell sanitizer is ceased, or test strips need to be obtained for it. Ensure that there are test strips available for every type of sanitizer that is used in a facility.",
+  "citation": "4-302.14",
+  "citation_text": "4-302.14 Sanitizing Solutions, Testing Devices. A test kit or other device that accurately measures the concentration in MG/L of SANITIZING solutions shall be provided.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "FIRST REPEAT- The following nonfood contact surfaces are observed to be in need of cleaning: \n\n1. The gaskets of the doors of the larger preparation cooler in the kitchen. \n2. The standing white freezer needs to be defrosted. \n\nEnsure that nonfood contact surfaces are cleaned and maintained cleaned to prevent the accumulation of soil residues.",
+  "citation": "4-602.13",
+  "citation_text": "4-602.13 Nonfood-Contact Surfaces. NonFOOD-CONTACT SURFACES of EQUIPMENT shall be cleaned at a frequency necessary to preclude accumulation of soil residues.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "SECOND REPEAT- The floor behind and under the cook-line equipment is observed to have an accumulation of soil residue on it. This was shown to the PIC. Ensure that this is cleaned to prevent pest harborage conditions. Ensure that physical facilities are being cleaned as often as necessary to maintain them clean.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "916051"
+ },
+ {
+  "item": 9,
+  "title": "No bare-hand contact with RTE food or a pre-approved alternative procedure properly allowed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The operator was observed to touch toast and prepare a sandwich with their bare hands. CORRECTED- The operator was educated that there needs to be a barrier present when handling ready-to-eat foods, such as deli tissue, single-use gloves, or a utensil. The operator has gloves available to use. Ensure that ready-to-eat foods are always handled with a suitable barrier to prevent contamination to food.",
+  "citation": "3-301.11(B)",
+  "citation_text": "3-301.11(B) Preventing Contamination from Hands. (B) Except when washing fruits and vegetables as specified under §3-302.15 or as specified in (D) and (E) of this section, FOOD EMPLOYEES may not contact exposed, READY-TO-EAT FOOD with their bare hands and shall use suitable UTENSILS such as deli tissue, spatulas, tongs, single-use gloves, or dispensing EQUIPMENT.",
+  "inspection_id": "916044"
+ },
+ {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The handwashing sink was observed to have utensils in it. CORRECTED- The PIC removed the utensils from the handwashing sink and was educated that handwashing sinks should be maintained at all times to be accessible for employee use. Ensure that handwashing sinks are ONLY used for their intended purpose of handwashing.",
+  "citation": "5-205.11",
+  "citation_text": "5-205.11 Using a Handwashing Sink. (A) A HANDWASHING SINK shall be maintained so that it is accessible at all times for EMPLOYEE use. (B) A HANDWASHING SINK may not be used for purposes other than handwashing.",
+  "inspection_id": "916044"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was observed to be two unopened packages of raw bacon and two rolls of raw pork above a bag of cheese, tater tots, and a package of biscuits in the fridge. CORRECTED- The raw items were moved to the bottom shelf of the fridge and the PIC was educated on proper storage order. Ensure that food is protected from contamination during preparation, storage, holding, and display.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food.",
+  "inspection_id": "916044"
+ },
+ {
   "item": 58,
   "title": "Allergen awareness training for CFPM",
   "repeat": false,
