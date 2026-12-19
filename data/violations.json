@@ -1,5 +1,115 @@
 [
  {
+  "item": 10,
+  "title": "Adequate handwashing sinks properly supplied and accessible.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is hand soap missing at the hank sink inside of the dish room. Discussed with PIC. PIC indicated that the dispenser takes a special key and that she will purchase a pump bottle of soap. Ensure that all hand sinks are equipped with hand soap to be sure that hands are getting washed properly. Will follow-up December 21, 2026 to see that soap has been provided to the sink.",
+  "citation": "6-301.11",
+  "citation_text": "6-301.11 Handwashing Cleanser, Availability. Each HANDWASHING SINK or group of 2 adjacent HANDWASHING SINKS shall be provided with a supply of hand cleaning liquid, powder, or bar soap.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 13,
+  "title": "Food in good condition, safe, and unadulterated.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There was a container of moldy scrambled eggs stored inside of the prep cooler within the kitchen area. The eggs were dated marked with a preparation date of November 25, 2026 (over three weeks ago). Shown to the PIC and the eggs were discarded. The PIC indicated that the eggs weren’t going to be served to the public. Ensure that Time/Temperature Control (TCS) foods are never held in house longer than 7 days and never contain mold.",
+  "citation": "3-101.11",
+  "citation_text": "3-101.11 Safe, Unadulterated, and Honestly Presented. FOOD shall be safe, unADULTERATED, and, as specified under § 3-601.12, honestly presented.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There were a few knives and pizza cutters that were stored on top of a box of gloves, as well as the countertop where the oven is stored. These areas aren’t frequently sanitized, and shouldn’t be used to store utensils that will be in contact with food. Ensure that utensils are stored on a clean surface where they aren’t exposed to contamination.",
+  "citation": "4-602.11(E)",
+  "citation_text": "4-602.11(E) Equipment Food-Contact Surfaces and Utensils. (E) Except when dry cleaning methods are used as specified under § 4-603.11, surfaces of UTENSILS and EQUIPMENT contacting FOOD that is not TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be cleaned: (1) At any time when contamination may have occurred; (2) At least every 24 hours for iced tea dispensers and CONSUMER self service UTENSILS such as tongs, scoops, or ladles; (3) Before restocking CONSUMER self-service EQUIPMENT and UTENSILS such as condiment dispensers and display containers; and (4) In EQUIPMENT such as ice bins and BEVERAGE dispensing nozzles and enclosed components of EQUIPMENT such as ice makers, cooking oil storage tanks and distribution lines, BEVERAGE and syrup dispensing lines or tubes, coffee bean grinders, and water vending EQUIPMENT: (a) At a frequency specified by the manufacturer, or (b) Absent manufacturer specifications, at a frequency necessary to preclude accumulation of soil or mold.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Both baffles of the ice shoot on the soda machine contained a slimy substance. Discussed with PIC that food contact surfaces must always be free of soil debris. Ensure that ice is cleaned (and sanitized) to prevent contamination of ice. Will follow-up on December 21, 2027 to see that ice shoots have been cleaned.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There were various TCS foods that lacked date marking inside of the prep cooler in the kitchen area. These items include gravy, sliced cheese, meats, etc. Discussed that all TCS foods held in-house overnight must be date marked with the date that they are prepared. Ensure that TCS foods are date marked.",
+  "citation": "3-501.17(A)",
+  "citation_text": "3-501.17(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (A) Except when PACKAGING FOOD using a REDUCED OXYGEN PACKAGING method as specified under § 3-502.12, and except as specified in (E) and (F) of this section, refrigerated, READY-TO-EAT, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and held in a FOOD ESTABLISHMENT for more than 24 hours shall be clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5C (41F) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There were various manufactured sandwiches stored in the grab & go cooler that exceeded the manufacturer’s use by dates. Most of the expiration dates were between early and mid December. Discussed with the PIC and the expired sandwiches were taken from the cooler to be discarded to correct the violation. Ensure that manufactured TCS foods are never kept past the manufactured date.",
+  "citation": "3-501.17(B)",
+  "citation_text": "3-501.17(B) Ready-to-Eat, Time/Temperature Control for Safety Food, Date Marking. (B) Except as specified in (E) - (G) of this section, refrigerated, READY-TO-EAT TIME/TEMPERATURE CONTROL FOR SAFETY FOOD prepared and PACKAGED by a FOOD PROCESSING PLANT shall be clearly marked, at the time the original container is opened in a FOOD ESTABLISHMENT and if the FOOD is held for more than 24 hours, to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded, based on the temperature and time combinations specified in (A) of this section and: (1) The day the original container is opened in the FOOD ESTABLISHMENT shall be counted as Day 1; and (2) The day or date marked by the FOOD ESTABLISHMENT may not exceed a manufacturer’s use-by date if the manufacturer determined the use-by date based on FOOD safety.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There were various of dead bugs observed on the floor (right of 2 door freezer) inside of the kitchen area. The PIC indicated that the premise recently had a major insect issue and voluntarily stopped operations to start treatment. The kitchen was shut down for over a month and Orkin was contacted to provide treatment to the premise. There were no live insects observed during the visit and the PIC indicated that the facility has noticed a tremendous reduction of insects since treatment started. Discussed proper cleaning with the PIC to remove dead insects and prevent harboring conditions for live insects. Will follow-up on January 8, 2027 to see that insects have been removed from premise. \n\nIn addition, more dead insects were observed in back storage area that stores bottles of liquor. Ensure that facility facilities are cleaned as frequent as necessary.",
+  "citation": "6-501.111(C)",
+  "citation_text": "6-501.111(C) Controlling Pests. The PREMISES shall be maintained free of insects, rodents, and other pests. The presence of insects, rodents, and other pests shall be controlled to eliminate their presence on the PREMISES by: (C) Using methods, if pests are found, such as trapping devices or other means of pest control as specified under §§ 7-202.12, 7-206.12, and 7-206.13.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The premise could truly benefit from a deep cleaning. Debris accumulation was observed in the following areas: \n- floors behind and around storage racks inside dish room\n- floor underneath where bottled drinks(milks) are stored inside the floor coolers\n- floor within back storage area where bottled liquor is stored \n\nEnsure that physical facilities are cleaned as frequent as necessary to prevent debris accumulation.",
+  "citation": "6-501.12",
+  "citation_text": "6-501.12 Cleaning, Frequency and Restrictions. (A) PHYSICAL FACILITIES shall be cleaned as often as necessary to keep them clean. (B) Except for cleaning that is necessary due to a spill or other accident, cleaning shall be done during periods when the least amount of FOOD is exposed such as after closing.",
+  "inspection_id": "916476"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The rubber part of the soda gun holster was observed with dried debris. Discussed with the PIC and the holster was cleaned during the visit. Ensure that surfaces that come in contact with food are cleaned as frequent as necessary to prevent debris accumulation.",
+  "citation": "4-702.11",
+  "citation_text": "4-702.11 Before Use After Cleaning. UTENSILS and FOOD-CONTACT SURFACES of EQUIPMENT shall be SANITIZED before use after cleaning.",
+  "inspection_id": "916461"
+ },
+ {
+  "item": 51,
+  "title": "Plumbing installed; proper backflow devices.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The pipe underneath the handwashing sink inside of the women’s restroom has a significant leak. There is a catch bucket underneath the sink to catch the leaking waste water. Ensure that plumbing is repaired and that the sink is in leak free condition. Will follow-up January 4, 2027 to see that plumbing has been repaired.",
+  "citation": "5-205.15(A)",
+  "citation_text": "5-205.15(A) System Maintained in Good Repair. A plumbing system shall be: (A) Repaired according to LAW.",
+  "inspection_id": "916461"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The bottom portion of the wall inside of the men’s bathroom is missing, exposing wood, insulation, and other materials behind the surface layer.  Discussed with PIC. Ensure that the exposed wall area is enclosed and is repaired so that wall is completely smooth, easily cleanable, and non absorbent.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted.",
+  "inspection_id": "916461"
+ },
+ {
   "item": 36,
   "title": "Thermometers are provided and accurate.",
   "repeat": false,
