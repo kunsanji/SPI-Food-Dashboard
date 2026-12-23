@@ -1,5 +1,205 @@
 [
  {
+  "item": 22,
+  "title": "Proper cold holding temperatures.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed pizza sauce to be cold holding at 60F. Discussed with PIC, sauce was discarded. Staff believes in refrigerated sauce was used when last refilled. Ensure any TCS item being cold held is kept at or below 41F.",
+  "citation": "3-501.16(A)(2)",
+  "citation_text": "3-501.16(A)(2) Time/Temperature Control for Safety Food, Hot and Cold Holding. (A) Except during preparation, cooking, or cooling, or when time is used as the public health control as specified under §3-501.19, and except as specified under (B) and in (C) of this section, TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be maintained:(2) At 5°C (41°F) or less.",
+  "inspection_id": "917038"
+ },
+ {
+  "item": 23,
+  "title": "Proper date marking and disposition.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed multiple pizzas in walk in cooler to be missing date marking. Discussed with PIC, education was provided on proper date marking and items were date marked. Ensure after 24 hours, any TCS item is properly date marked and discarded after 7 days.",
+  "citation": "3-501.18(A)",
+  "citation_text": "3-501.18(A) Ready-to-Eat, Time/Temperature Control for Safety Food, Disposition. (A) A FOOD specified in 3-501.17(A) or (B) shall be discarded if it: (1) Exceeds the temperature and time combination specified in 3-501.17(A), except time that the product is frozen; (2) Is in a container or PACKAGE that does not bear a date or day; or (3) Is inappropriately marked with a date or day that exceeds a temperature and time combination as specified in 3-501.17(A).",
+  "inspection_id": "917038"
+ },
+ {
+  "item": 47,
+  "title": "Food and non-food contact surfaces cleanable, properly designed, constructed, and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed a small leak to be present in walk in freezer. Discussed with PIC, leak will be serviced. Ensure no leaks are present within walk in freezers.",
+  "citation": "4-501.11(A)",
+  "citation_text": "4-501.11(A) Good Repair and Proper Adjustment. (A) EQUIPMENT shall be maintained in a state of repair and condition that meets the requirements specified under Parts 4-1 and 4-2.",
+  "inspection_id": "917038"
+ },
+ {
+  "item": 49,
+  "title": "Non-food contact surfaces clean.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed pizza splash to be present within prep coolers, mainly on the lids within prep cooler. Discussed with PIC, areas will be cleaned. Ensure non food contact surfaces are cleaned at a frequency that prevents splash accumulation.",
+  "citation": "4-601.11(C)",
+  "citation_text": "4-601.11(C) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (C) NonFOOD-CONTACT SURFACES of EQUIPMENT shall be kept free of an accumulation of dust, dirt, FOOD residue, and other debris.",
+  "inspection_id": "917038"
+ },
+ {
+  "item": 45,
+  "title": "Single use/single service articles are properly stored and used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed the to go containers on the cook line to be stored not inverted. PIC was made aware and the containers were flipped to protect the food contact surface. Ensure single-service items are protected during storage.",
+  "citation": "4-903.11(A)",
+  "citation_text": "4-903.11(A) Equipment, Utensils, Linens, and Single-Service and Single-Use Articles. (A) Except as specified in (D) of this section, cleaned EQUIPMENT and UTENSILS, laundered LINENS, and SINGLE-SERVICE and SINGLE-USE ARTICLES shall be stored: (1) In a clean, dry location; (2) Where they are not exposed to splash, dust, or other contamination; and (3) At least 15 cm (6 inches) above the floor. [C]",
+  "inspection_id": "917021"
+ },
+ {
+  "item": 52,
+  "title": "Sewage and waste water properly disposed.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed a soaked piece of cardboard under a prep cooler in the kitchen. Discussed with PIC. PIC stated the cooler is leaking and they change out the cardboard daily. A follow up has been scheduled for Monday January 4, 2027 to confirm the cooler leak has been repaired. Ensure condensation and other liquid drains properly.",
+  "citation": "5-403.12",
+  "citation_text": "5-403.12 Other Liquid Wastes and Rainwater. Condensate drainage and other nonSEWAGE liquids and rainwater shall be drained from point of discharge to disposal according to LAW.[C]",
+  "inspection_id": "917021"
+ },
+ {
+  "item": 15,
+  "title": "Food separated and protected.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "(i) Observed raw chicken stored above yogurt in the walk-in cooler. CORRECTED: PIC was notified and moved the raw chicken to the lower shelf and removed the yogurt so it was no longer below the chicken. \n(ii) Observed shell eggs stored on top of cooked mashed potatoes in the outdoor storage cooler. CORRECTED: PIC was notified and moved the raw shell eggs back to the container of shell eggs that was not on top of the cooked mashed potatoes.\nEnsure raw animal proteins are stored below ready-to-eat foods that are already cooked.",
+  "citation": "3-302.11(A)(1)",
+  "citation_text": "3-302.11(A)(1) Packaged and Unpackaged Food - Separation, Packaging, and Segregation. (A) FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD including other raw animal FOOD such as FISH for sushi or MOLLUSCAN SHELLFISH, or other raw READY-TOEAT FOOD such as fruits and vegetables, (b) Cooked READY-TO-EAT FOOD, and (c) Fruits and vegetables before they are washed; (d) Frozen, commercially processed and packaged raw animal FOOD may be stored or displayed with or above frozen, commercially processed and packaged, ready-to-eat food. [P]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed 3 sanitizer buckets (1 in the dish area and 2 in the cookline) to have little to no measurable concentration of chemical sanitizer (Chlorine). CORRECTED: PIC was notified and added bleach sanitizer to all 3 buckets until they measured between 50-200ppm, a safe and effective concentration of Chlorine-based sanitizer. Ensure sanitizer buckets are made and tested frequently to confirm the concentration of sanitizer is safe and effective.",
+  "citation": "4-501.114(A)",
+  "citation_text": "4-501.114(A) Manual and Mechanical Warewashing Equipment, Chemical Sanitization - Temperature, pH, Concentration, and Hardness. A chemical SANITIZER used in a SANITIZING solution for a manual or mechanical operation at contact times specified under 4-703.11(C) shall meet the criteria specified under §7-204.11 Sanitizers, Criteria, shall be used in accordance with the EPA-registered label use instructions, and shall be used as follows: (A) A chlorine solution shall have a minimum temperature based on the concentration and PH of the solution as listed in the chart in 4-501.114 (A). [P]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 38,
+  "title": "Insects, rodents, and animals not present.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed a gap in the back door along the bottom and left perimeter, allowing light to enter. This gap may serve as a location for pest to enter the facility. Ensure weather stripping is placed to seal the gap by the next routine inspection. PIC was notified.",
+  "citation": "6-202.15(A)",
+  "citation_text": "6-202.15(A) Outer Openings, Protected. (A) Except as specified in (B), (C), and (E) and under (D) of this section, outer openings of a FOOD ESTABLISHMENT shall be protected against the entry of insects and rodents by: (1) Filling or closing holes and other gaps along floors, walls, and ceilings; (2) Closed, tight-fitting windows; and (3) Solid, self-closing, tight-fitting doors. [C]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 43,
+  "title": "In-use utensils: properly stored.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed the utensils for serving the desserts are stored in a water well with the water not flowing at a sufficient velocity to flush particles to the drain. There were soil residues floating in the water well. PIC was notified that the water well was not allowing for proper storage of the utensils as the water was not running fast enough. PIC will look at adjusting the water velocity. Ensure food dispensing utensils stored in running water are flushing debris down the drain.",
+  "citation": "3-304.12(D)",
+  "citation_text": "3-304.12(D) In-Use Utensils, Between-Use Storage. During pauses in FOOD preparation or dispensing, FOOD preparation and dispensing UTENSILS shall be stored: (D) In running water of sufficient velocity to flush particulates to the drain, if used with moist food such as ice cream or mashed potatoes. [C]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 43,
+  "title": "In-use utensils: properly stored.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "(i) Observed an in-use gyro meat slicer stored on top of a cloth in the food storage shelves. Surrounding boxes were soaked in grease. CORRECTED: PIC moved the slicer to a plate in front the gyro spinner.\n(ii) Observed an in-use skillet stored on top of the drink dispenser cartridges for the soda fountain. Cardboard and bags of soda fountain syrup were soaked in grease. CORRECTED: PIC moved the skillet and talked with staff about proper storage of in-use utensils.\nThese are not approved area for storage of in-use utensils, especially as there is potential for cross-contamination from the utensils to other items on the shelves, and most of those items cannot be sanitized. \nCease storing in-use utensils on storage shelves. \nIn-use utensils should be stored on surfaces that are able to washed, rinsed, and sanitized (ex. a plate), or discarded after 4 hours of food prep (ex. a paper plate or a piece of aluminum foil).",
+  "citation": "3-304.12(C)",
+  "citation_text": "3-304.12(C) In-Use Utensils, Between-Use Storage. During pauses in FOOD preparation or dispensing, FOOD preparation and dispensing UTENSILS shall be stored:(C) On a clean portion of the food preparation table or cooking equipment only if the in-use utensil and the food-contact surface of the food preparation table or cooking equipment are cleaned and sanitized at a frequency specified under §§ 4-602.11 and 4-702.11. [C]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed a mop stored on the floor instead hanging above a mop sink or in the upper basket of a mop bucket where it can air-dry without soiling walls or equipment. CORRECTED: PIC was notified and moved the mop to the proper location. Ensure mops are properly stored between uses so that they can air-dry.",
+  "citation": "6-501.16",
+  "citation_text": "6-501.16 Drying Mops. After use, mops shall be placed in a position that allows them to air-dry without soiling walls, EQUIPMENT, or supplies. [C]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 56,
+  "title": "Adequate ventilation and lighting; designated areas used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "(i) Observed the protective light covers for the walk-ins were missing from the light bulbs. Partially CORRECTED: PIC was notified and located one of the covers and put it back on the light, and was going to locate the other cover later that day.\n(ii) Observed some lights in the kitchen that do not have a cover (above the standing 2-cooler by the kitchen door), and have become coated in soil residues. PIC was notified, and will get those lights covered before the next routine inspection. \nEnsure that light bulbs are shielded to prevent potential contamination and to provide smooth easily cleanable surfaces.",
+  "citation": "6-202.11(A)",
+  "citation_text": "6-202.11(A) Light Bulbs, Protective Shielding. (A) Except as specified in (B) of this section, light bulbs shall be shielded, coated, or otherwise shatter-resistant in areas where there is exposed FOOD; clean EQUIPMENT, UTENSILS, and LINENS; or unwrapped SINGLE-SERVICE and SINGLE-USE ARTICLES. [C]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 56,
+  "title": "Adequate ventilation and lighting; designated areas used.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed several items of clothing stored within and on top of dry storage goods. CORRECTED: PIC was notified and all items were removed and moved to the designated area for clothing, wall hooks near the back door. Ensure that designated areas are used for personal items so as to prevent the contamination of food, equipment, linens, utensils, and single-use and single-service articles.",
+  "citation": "6-403.11(B)",
+  "citation_text": "6-403.11(B) Designated Areas. (B) Lockers or other suitable facilities shall be located in a designated room or area where contamination of FOOD, EQUIPMENT, UTENSILS, LINENS, and SINGLESERVICE and SINGLE-USE ARTICLES can not occur. [C]",
+  "inspection_id": "916940"
+ },
+ {
+  "item": 11,
+  "title": "Food obtained from approved source.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Nine plastic clamshell containers of cheese observed in the 4th cooler without any labeling. PIC stated that the cheese was portioned on-site from bulk received from their supplier. Spices and other items also observed unlabeled or minimally labeled (name of contents only), repackaged in plastic ZipLoc bags. Establishment currently does not have the facilities to handle unpackaged foods. Cease repackaging on-site. See General Comments for more information on what is needed to upgrade and continue these practices.",
+  "citation": "3-201.11(A)",
+  "citation_text": "3-201.11(A) Compliance with Food Law. (A) FOOD shall be obtained from sources that comply with LAW. [P]",
+  "inspection_id": "916847"
+ },
+ {
+  "item": 37,
+  "title": "Food properly labeled; original container.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Clamshells of cheese and bagged spices observed with no labeling or minimal labeling (name of item only). Items must be labeled according to Food Code (see below). However, facility must cease repackaging items until permit level is upgraded (see #11 and General Comments for details).\n3-602.11(B)(1)-(4) and (6) Food Labels. (B) Label information shall include: (1) The common name of the FOOD, or absent a common name, an adequately descriptive identity statement; (2) If made from two or more ingredients, a list of ingredients and subingredients in descending order of predominance by weight, including a declaration of artificial colors, artificial flavors and chemical preservatives, if contained in the FOOD; (3) An accurate declaration of the net quantity of contents; (4) The name and place of business of the manufacturer, packer, or distributor; and (6) Except as exempted in the Federal Food, Drug, and Cosmetic Act § 403(q)(3) - (5), nutrition labeling as specified in 21 CFR 101 - Food Labeling and 9 CFR 317 Subpart B Nutrition Labeling.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "916847"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The one operational restroom does not have a covered trash can. Add a covered trash can.",
+  "citation": "5-501.17",
+  "citation_text": "5-501.17 Toilet Room Receptacle, Covered. A toilet room used by females shall be provided with a covered receptacle for sanitary napkins. [C]",
+  "inspection_id": "916847"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Acoustic ceiling tiles observed in the restroom. Restroom ceilings must be smooth and easily cleanable. Replace acoustic ceiling tiles with smooth, easily cleanable vinyl ceiling tiles in the restrooms.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted. [C]",
+  "inspection_id": "916847"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed no sanitizer available in the facility for sanitizing equipment and utensils. The facility is equipped with a quaternary ammonia sanitizer dispenser, but the container of chemical was empty. The facility was using a cleaner with bleach rather than the dispenser. However, this chemical is not rated as safe for food-contact surfaces. The PIC was informed, and bleach was acquired during today’s visit. A sanitizer bucket was prepared, measuring 100ppm chlorine. Ensure staff are monitoring chemical availability and never operating a food service establishment without adequate sanitizer.",
+  "citation": "4-303.11(B)",
+  "citation_text": "4-303.11(B) Cleaning Agents and Sanitizers, Availability. (B) Except for those that are generated on-site at the time of use, chemical SANITIZERS that are used to sanitize EQUIPMENT and UTENSILS as specified under Part 4-7, shall be provided and available for use during all hours of operation.",
+  "inspection_id": "916829"
+ },
+ {
+  "item": 48,
+  "title": "Warewashing facilities: installed, maintained, and used; test strips.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Inspector observed no testing device available for measuring the sanitizing final rinse for the dish machine in the kitchen. The person in charge was informed of need for a testing device (dish thermometer puck, dish machine testing stickers). The dish machine in the kitchen is a residential machine and cannot be tested during the inspection. Inspector informed staff that a log is required to monitor the temperature of the machine. Ensure staff are regularly testing the machine with either a dish puck or temperature stickers and recording in a log for inspector to view. The inspector will follow-up on January 4, 2027 to ensure a temperature measuring device and log is available in the facility.",
+  "citation": "4-302.13(B)",
+  "citation_text": "4-302.13(B) Temperature Measuring Devices, Manual and Mechanical Warewashing. (B) In hot water mechanical WAREWASHING operations, an irreversible registering temperature indicator shall be provided and readily accessible for measuring the UTENSIL surface temperature.",
+  "inspection_id": "916822"
+ },
+ {
   "item": 16,
   "title": "Food-contact surfaces; cleaned and sanitized.",
   "repeat": false,
