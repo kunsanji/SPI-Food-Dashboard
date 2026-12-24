@@ -1,5 +1,75 @@
 [
  {
+  "item": 50,
+  "title": "Hot and cold water available; adequate pressure.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "There is observed to be no hot water coming from the faucet of the men’s restroom. The women’s restroom is locked for the employees only and was observed to have hot water from the faucet. A follow up is scheduled for 1/4/2027 to ensure that the issue has been repaired and that there is hot water available in the public bathroom. Ensure that there is always hot and cold water available from all sinks in a facility.",
+  "citation": "5-103.11(B)",
+  "citation_text": "5-103.11(B) Capacity. (B) Hot water generation and distribution systems shall be sufficient to meet the peak hot water demands throughout the FOOD ESTABLISHMENT.",
+  "inspection_id": "917144"
+ },
+ {
+  "item": 16,
+  "title": "Food-contact surfaces; cleaned and sanitized.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The baffles of the ice machine were observed soiled with pink slime. The PIC indicated that Falcon’s Cleaning Service is scheduled to clean the ice machine tomorrow (12/23). Ensure that baffles are cleaned as frequent as necessary to prevent debris accumulation and contamination of ice. Will follow-up January 4, 2027 to see that baffles have been cleaned.",
+  "citation": "4-601.11(A)",
+  "citation_text": "4-601.11(A) Equipment, Food-Contact Surfaces, Nonfood-Contact Surfaces, and Utensils. (A) EQUIPMENT FOOD-CONTACT SURFACES and UTENSILS shall be clean to sight and touch.",
+  "inspection_id": "917136"
+ },
+ {
+  "item": 53,
+  "title": "Toilet facilities: properly constructed, supplied, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Both bathroom doors lack self closers. Discussed with the PIC that bathroom doors will need to be self closing. Ensure that self closers are added to the bathroom doors.",
+  "citation": "6-202.14",
+  "citation_text": "6-202.14 Toilet Rooms, Enclosed. Except where a toilet room is located outside a food establishment and does not open directly into the food establishment such as a toilet room that is provided by the management of a shopping mall, a toilet room located on the PREMISES shall be completely enclosed and provided with a tight-fitting and self-closing door.",
+  "inspection_id": "917136"
+ },
+ {
+  "item": 57,
+  "title": "Food handler training",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "The individual working at the time of the inspection did not have a food handler certificate. Ensure that all bartenders obtain a food handler certificate if handling ice and cut fruits.\n\n410 ILCS 625/3.06(b). Food handler training: restaurants. (b) Unless otherwise provided, all food handlers employed by a restaurant, other than someone holding a food service sanitation manager certificate, must receive or obtain American National Standards Institute-accredited training in basic safe food handling principles within 30 days after employment and every 3 years thereafter. Notwithstanding the provisions of Section 3.05 of this Act, food handlers employed in nursing homes, licensed day care homes and facilities, hospitals, schools, and long-term care facilities must renew their training every 3 years. There is no limit to how many times an employee may take the training. The training indicated in subsections (e) and (f) of this Section is transferable between employers, but not individuals. The training indicated in subsections (c) and (d) of this Section is not transferable between individuals or employers. Proof that a food handler has been trained must be available upon reasonable request by a State or local health department inspector and may be provided electronically.",
+  "citation": "",
+  "citation_text": "",
+  "inspection_id": "917136"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": true,
+  "mentions_repeat": false,
+  "comment": "Upon arrival, there wasn’t an employee present who was food manager certified. Discussed getting at least one more individual food manager certified to ensure that all hours of operation are covered.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "917134"
+ },
+ {
+  "item": 2,
+  "title": "Certified Food Protection Manager (CFPM).",
+  "repeat": false,
+  "mentions_repeat": false,
+  "comment": "Observed that the only staff member present only had a Food Handler card. The regular PIC who has a Certified Food Protection Manager certificate (CFPM) was absent during the inspection. PLAN IN PLACE: PIC and Inspector have been in previous contact about getting additional staff members CFPM certified. Ensure the PIC is a CFPM.",
+  "citation": "2-102.12(A)",
+  "citation_text": "2-102.12(A) Certified Food Protection Manager. (A) The PERSON IN CHARGE shall be a certified FOOD protection manager who has shown proficiency of required information through passing a test that is part of an ACCREDITED PROGRAM.",
+  "inspection_id": "917133"
+ },
+ {
+  "item": 55,
+  "title": "Physical facilities installed, maintained, and cleaned.",
+  "repeat": false,
+  "mentions_repeat": true,
+  "comment": "3RD REPEAT: Inspectors observed the ceiling tiles in the room with the warewashing and fryers are deteriorating. There are portions of the ceiling tiles that are peeling off over food preparation areas. The ceiling tiles must be repaired/replaced to make a smooth, easily cleanable surface by the next routine inspection. PLAN IN PLACE: PIC and Inspector have been in contact about just replacing the ceiling tiles (until the outside funding is available for more extensive repairs). PIC states that they have someone coming out in the next week to fix the ceiling tiles, and Inspector observes that a ceiling tile has been removed to potentially give that repair person access to the ceiling. Ensure that floors, walls, and ceilings, are smooth and easily cleanable.",
+  "citation": "6-101.11(A)(1)",
+  "citation_text": "6-101.11(A)(1) Surface Characteristics. (A) Except as specified in (B) of this section, materials for indoor floor, wall, and ceiling surfaces under conditions of normal use shall be: (1) SMOOTH, durable, and EASILY CLEANABLE for areas where FOOD ESTABLISHMENT operations are conducted. [C]",
+  "inspection_id": "917133"
+ },
+ {
   "item": 22,
   "title": "Proper cold holding temperatures.",
   "repeat": false,
